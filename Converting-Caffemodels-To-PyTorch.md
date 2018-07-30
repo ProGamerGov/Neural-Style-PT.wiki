@@ -75,7 +75,8 @@ Then the model is converted from a `.t7` format, to a `.pth` format:
 python t7_to_state_dict.py --input_t7 VGG_ILSVRC_19_layers.t7 --model_name VGG_ILSVRC_19_layers
 ```
 
-The `t7_to_state_dict.py` has been modified so that the `--model_name` parameter value is used to search for the definition used to convert the model. Only VGG-16, VGG-19, and NIN models are supported currently, though it should be easy to add support for other models. 
+
+* The `t7_to_state_dict.py` has been modified so that the `--model_name` parameter value is used to search for the definition used to convert the model. Only VGG-16, VGG-19, and NIN models are supported currently, though it should be easy to add support for other models. 
 
 ---
 
