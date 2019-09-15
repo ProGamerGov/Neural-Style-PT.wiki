@@ -83,3 +83,8 @@ python t7_to_state_dict.py --input_t7 VGG_ILSVRC_19_layers.t7 --model_name VGG_I
 You can find a list of Caffe models that should be compatible with these conversion scripts, on the Neural-Style wiki: https://github.com/jcjohnson/neural-style/wiki/Using-Other-Neural-Models
 
 ---
+
+
+Another conversion tool that can be used is: https://github.com/clcarwin/convert_torch_to_pytorch. Though you have to use PyTorch-vgg's caffemodel to t7 script first. 
+
+---
