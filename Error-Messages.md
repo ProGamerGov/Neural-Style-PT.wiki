@@ -52,6 +52,6 @@ of the CUDA driver.
 ```
 
 
-You will need to update your drivers if you wish to the downloaded version of PyTorch.
+You will need to update your drivers if you wish to use the downloaded version of PyTorch.
 
 ---
