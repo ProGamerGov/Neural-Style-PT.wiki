@@ -6,6 +6,7 @@
 
 
 
+### Image size issues
 
 ```
 Traceback (most recent call last):
@@ -48,7 +49,7 @@ RuntimeError: Given input size: (512x1x1). Calculated output size: (512x0x0). Ou
 The value used for `-image_size` is too small.
 
 
-###Incorrect Layer Names
+### Incorrect Layer Names
 
 ```
 Traceback (most recent call last):
@@ -78,7 +79,7 @@ AttributeError: 'int' object has no attribute 'backward'
 
 If you were using the nin_imagenet.pth (NIN) model, you either forgot to specify the layers to use with `-content_layers` `-style_layers`, or you used invalid layers. NIN has different layer names than the VGG models.  
 
-###Driver Errors:
+### Driver Errors:
 
 ```
 Traceback (most recent call last):
