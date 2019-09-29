@@ -6,6 +6,37 @@
 
 
 
+### `-gpu` Issues:
+
+```
+Traceback (most recent call last):
+  File "/usr/local/bin/neural-style", line 485, in <module>
+    main()
+  File "/usr/local/bin/neural-style", line 268, in main
+    optimizer.step(feval)
+  File "/usr/local/lib/python3.5/dist-packages/torch/optim/lbfgs.py", line 307, in step
+    orig_loss = closure()
+  File "/usr/local/bin/neural-style", line 257, in feval
+    loss += mod.loss.to(backward_device)
+RuntimeError: CUDA error: invalid device ordinal
+```
+
+```
+Traceback (most recent call last):
+  File "neural_style.py", line 474, in <module>
+    main()
+  File "neural_style.py", line 257, in main
+    optimizer.step(feval)
+  File "/usr/local/lib/python3.5/dist-packages/torch/optim/lbfgs.py", line 307, in step
+    orig_loss = closure()
+  File "neural_style.py", line 241, in feval
+    loss += mod.loss.to(backward_device)
+RuntimeError: CUDA error: invalid device ordinal
+```
+
+You listed/gave a device number to `-gpu` that doesn't exist.
+
+
 ### Image size issues
 
 ```
