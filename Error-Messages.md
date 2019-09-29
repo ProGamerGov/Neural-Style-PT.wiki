@@ -5,6 +5,13 @@
 ---
 
 
+### Permission Issues:
+
+```
+ -bash: ./starry_stanford.sh: Permission denied
+```
+
+**Solution:**
 
 ### `-gpu` Issues:
 
