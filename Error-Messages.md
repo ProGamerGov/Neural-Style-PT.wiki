@@ -6,6 +6,63 @@
 
 
 
+
+```
+Traceback (most recent call last):
+  File "neural_style.py", line 474, in <module>
+    main()
+  File "neural_style.py", line 163, in main
+    net(content_image)
+  File "/usr/local/lib/python2.7/dist-packages/torch/nn/modules/module.py", line 491, in __call__
+    result = self.forward(*input, **kwargs)
+  File "/usr/local/lib/python2.7/dist-packages/torch/nn/modules/container.py", line 91, in forward
+    input = module(input)
+  File "/usr/local/lib/python2.7/dist-packages/torch/nn/modules/module.py", line 491, in __call__
+    result = self.forward(*input, **kwargs)
+  File "/usr/local/lib/python2.7/dist-packages/torch/nn/modules/pooling.py", line 547, in forward
+    self.padding, self.ceil_mode, self.count_include_pad)
+RuntimeError: Given input size: (1000x5x10). Calculated output size: (1000x0x5). Output size is too small at /home/ubuntu/pytorch/aten/src/THCUNN/generic/SpatialAveragePooling.cu:63
+```
+
+```
+Traceback (most recent call last):
+  File "neural_style.py", line 474, in <module>
+    main()
+  File "neural_style.py", line 163, in main
+    net(content_image)
+  File "/usr/local/lib/python3.5/dist-packages/torch/nn/modules/module.py", line 547, in __call__
+    result = self.forward(*input, **kwargs)
+  File "/usr/local/lib/python3.5/dist-packages/torch/nn/modules/container.py", line 92, in forward
+    input = module(input)
+  File "/usr/local/lib/python3.5/dist-packages/torch/nn/modules/module.py", line 547, in __call__
+    result = self.forward(*input, **kwargs)
+  File "/usr/local/lib/python3.5/dist-packages/torch/nn/modules/pooling.py", line 141, in forward
+    self.return_indices)
+  File "/usr/local/lib/python3.5/dist-packages/torch/_jit_internal.py", line 134, in fn
+    return if_false(*args, **kwargs)
+  File "/usr/local/lib/python3.5/dist-packages/torch/nn/functional.py", line 487, in _max_pool2d
+    input, kernel_size, stride, padding, dilation, ceil_mode)
+RuntimeError: Given input size: (512x1x1). Calculated output size: (512x0x0). Output size is too small
+```
+
+The value used for `-image_size` is too small.
+
+
+###Incorrect Layer Names
+
+```
+Traceback (most recent call last):
+  File "neural_style.py", line 474, in <module>
+    main()
+  File "neural_style.py", line 257, in main
+    optimizer.step(feval)
+  File "/usr/local/lib/python2.7/dist-packages/torch/optim/lbfgs.py", line 103, in step
+    orig_loss = closure()
+  File "neural_style.py", line 248, in feval
+    loss.backward()
+AttributeError: 'int' object has no attribute 'backward'
+```
+
 ```
 Traceback (most recent call last):
   File "neural_style.py", line 474, in <module>
