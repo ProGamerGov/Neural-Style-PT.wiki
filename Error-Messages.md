@@ -167,6 +167,6 @@ of the CUDA driver.
 ```
 
 
-**Solution:** You will need to update your drivers if you wish to use the downloaded version of PyTorch.
+**Solution:** You will need to update your drivers if you wish to use the downloaded version of PyTorch. This guide may be helpful for resolving the issue: https://askubuntu.com/questions/1077061/how-do-i-install-nvidia-and-cuda-drivers-into-ubuntu/1077063#1077063
 
 ---
