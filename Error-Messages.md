@@ -11,7 +11,7 @@
  -bash: ./starry_stanford.sh: Permission denied
 ```
 
-**Solution:**
+**Solution:** Run `chmod u+x ./starry_stanford.sh`.
 
 ### `-gpu` Issues:
 
@@ -41,7 +41,7 @@ Traceback (most recent call last):
 RuntimeError: CUDA error: invalid device ordinal
 ```
 
-You listed/gave a device number to `-gpu` that doesn't exist.
+**Cause:** You listed/gave a device number to `-gpu` that doesn't exist.
 
 
 ### Image size issues
@@ -84,7 +84,7 @@ Traceback (most recent call last):
 RuntimeError: Given input size: (512x1x1). Calculated output size: (512x0x0). Output size is too small
 ```
 
-The value used for `-image_size` is too small.
+**Cause:** The value used for `-image_size` is too small.
 
 
 ### Incorrect Layer Names
@@ -115,7 +115,7 @@ Traceback (most recent call last):
 AttributeError: 'int' object has no attribute 'backward'
 ```
 
-If you were using the nin_imagenet.pth (NIN) model, you either forgot to specify the layers to use with `-content_layers` `-style_layers`, or you used invalid layers. NIN has different layer names than the VGG models.  
+**Solution:** If you were using the nin_imagenet.pth (NIN) model, you either forgot to specify the layers to use with `-content_layers` `-style_layers`, or you used invalid layers. NIN has different layer names than the VGG models.  
 
 ### Driver Errors:
 
@@ -167,6 +167,6 @@ of the CUDA driver.
 ```
 
 
-You will need to update your drivers if you wish to use the downloaded version of PyTorch.
+**Solution:** You will need to update your drivers if you wish to use the downloaded version of PyTorch.
 
 ---
