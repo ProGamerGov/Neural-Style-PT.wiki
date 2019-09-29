@@ -4,6 +4,25 @@
 
 ---
 
+
+
+```
+Traceback (most recent call last):
+  File "neural_style.py", line 474, in <module>
+    main()
+  File "neural_style.py", line 257, in main
+    optimizer.step(feval)
+  File "/usr/local/lib/python2.7/dist-packages/torch/optim/adam.py", line 57, in step
+    loss = closure()
+  File "neural_style.py", line 248, in feval
+    loss.backward()
+AttributeError: 'int' object has no attribute 'backward'
+```
+
+If you were using the nin_imagenet.pth (NIN) model, you either forgot to specify the layers to use with `-content_layers` `-style_layers`, or you used invalid layers. NIN has different layer names than the VGG models.  
+
+###Driver Errors:
+
 ```
 Traceback (most recent call last):
   File "/usr/local/bin/neural-style", line 428, in <module>
