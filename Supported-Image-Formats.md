@@ -19,3 +19,7 @@ neural-style-pt supports every image file format that Pillow supports: https://p
 - PALM, PDF, XV Thumbnails
 
 ---
+
+The `-style_image` directory loading feature only supports JPG, JPEG, PNG, and TIFF, but you can add any of the fully supported or read-only extensions listed above to it [here](https://github.com/ProGamerGov/neural-style-pt/blob/master/neural_style.py#L63).
+
+---
