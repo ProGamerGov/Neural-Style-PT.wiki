@@ -1,10 +1,10 @@
 ---
 
+# The Full List of Image Formats Supported by neural-style-pt:
+
 
 neural-style-pt supports every image file format that Pillow supports: https://pillow.readthedocs.io/en/5.1.x/handbook/image-file-formats.html#fully-supported-formats
 
-
-# The Full List of Image Formats Supported by neural-style-pt:
 
 **`-content_image`, `-style_image`, `-init_image`, `-output_image` (Fully Supported) Formats:** 
 
