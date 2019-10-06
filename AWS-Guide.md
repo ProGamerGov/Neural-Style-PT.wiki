@@ -156,31 +156,107 @@ You'll now see this screen. Click "View Spot Requests" on the right:
 
 ![27_step](https://user-images.githubusercontent.com/10626398/66276695-99fd7e00-e852-11e9-8218-8d8241a61d1e.png)
 
-You'll now see this screen: 
+You'll now see this screen:
 
 ![28_step](https://user-images.githubusercontent.com/10626398/66276696-99fd7e00-e852-11e9-8a1a-3a65c09e0021.png)
+
+Click on "Instances" on the right hand side: 
+
 ![29_step](https://user-images.githubusercontent.com/10626398/66276697-99fd7e00-e852-11e9-8dfd-af75bc2e5ab8.png)
+
+You'll now see this screen. Click on your instance: 
+
 ![30_step](https://user-images.githubusercontent.com/10626398/66276698-99fd7e00-e852-11e9-9d3b-c3aa01697dab.png)
+
+Scroll down and look at the information in the bottom bar:
+
 ![31_step](https://user-images.githubusercontent.com/10626398/66276699-99fd7e00-e852-11e9-81d4-651dde4a77b4.png)
+
+Copy the public IPv4 address: 
+
 ![32_step](https://user-images.githubusercontent.com/10626398/66276700-9a961480-e852-11e9-9c7c-f4d5b44be164.png)
+
+And put that IPv4 address in your WinSCP session's Hostname: 
+
 ![33_step](https://user-images.githubusercontent.com/10626398/66276701-9a961480-e852-11e9-80ab-d69b610c758d.png)
+
+Now you'll see this screen. Click "Login":
+
 ![34_step](https://user-images.githubusercontent.com/10626398/66276702-9a961480-e852-11e9-89b8-da8aeeb5fdf1.png)
+
+Once your AMI is fully booted, WinSCP will give you this message. Click "Yes": 
+
 ![35_step](https://user-images.githubusercontent.com/10626398/66276703-9a961480-e852-11e9-869d-83d6a6779e21.png)
-![35-putty](https://user-images.githubusercontent.com/10626398/66276704-9a961480-e852-11e9-880b-27cad20d822d.png)
+
+You'll now see this screen:
+
 ![36_step](https://user-images.githubusercontent.com/10626398/66276674-979b2400-e852-11e9-822f-4519c248e505.png)
+
+Now click the two tiny PC screens with a lightning bolt in between them on the top left of WinSCP:
+
+![35-putty](https://user-images.githubusercontent.com/10626398/66276704-9a961480-e852-11e9-880b-27cad20d822d.png)
+
+PuTTY should automatically boot up and login to your AMI. If there's a key warning message, click "Yes":
+
 ![37_step](https://user-images.githubusercontent.com/10626398/66276675-9833ba80-e852-11e9-9941-c3c2580ecf65.png)
+
+Sometimes AMIs can have issues when you first boot them, so I like to test for that with a simple and useless `sudo apt-get install time` command: 
+
 ![38_step](https://user-images.githubusercontent.com/10626398/66276676-9833ba80-e852-11e9-91a9-69822368529a.png)
+
+Even if that command doesn't have any issues, it's still a good idea to reboot just encase. You should do this every time you boot up your AMI:
+
 ![39_step](https://user-images.githubusercontent.com/10626398/66276677-9833ba80-e852-11e9-8974-f5a9f6c080de.png)
+
+After you run the reboot command, PuTTY will stop working and give an error, letting you know it lost connection. Close the PuTTY window: 
+ 
 ![40_step](https://user-images.githubusercontent.com/10626398/66276678-9833ba80-e852-11e9-8262-51168b03b4ce.png)
+
+WinSCP will keep looking for the server until it's rebooted. If it stops, you can make it start again:
+
 ![41_step](https://user-images.githubusercontent.com/10626398/66276679-98cc5100-e852-11e9-9c27-b26ec913bd36.png)
+
+### Saving your AMI for later:
+
+Once you have installed everything that you want on your AMI, you now need to save it. Every time you load up the AMI, it will be exactly like it was when you saved it. Nothing is saved unless you create a new AMI from the current AMI.
+
+On the AWS console page, right click on your instance and navigate to "Create Image":
+ 
 ![42_step](https://user-images.githubusercontent.com/10626398/66276680-98cc5100-e852-11e9-88ff-95cc71f7cca4.png)
+
+You'll now see this page. Make sure there's enough storage space:
+
 ![43_step](https://user-images.githubusercontent.com/10626398/66276681-98cc5100-e852-11e9-9338-f4e43c9d2988.png)
+
+Give the Image a name and description, so that you will know what it contains in the future. Then click "Create Image" in the bottom right: 
+
 ![44_step](https://user-images.githubusercontent.com/10626398/66276682-98cc5100-e852-11e9-822c-a61770849d2f.png)
+
+You'll now see this page. Click "Close": 
+
 ![45_step](https://user-images.githubusercontent.com/10626398/66276683-98cc5100-e852-11e9-9757-5603cd53bbaa.png)
+
+Your AMI is now saved!
+
+### Loading a saved AMI
+
+Click on "AMIs" on the left panel:
+
 ![46_step](https://user-images.githubusercontent.com/10626398/66276684-98cc5100-e852-11e9-9af2-695cbe9ad40a.png)
+
+Right click on the AMI that you want to launch: 
+
 ![47_step](https://user-images.githubusercontent.com/10626398/66276685-98cc5100-e852-11e9-9936-5663fadfba59.png)
 ![48_step](https://user-images.githubusercontent.com/10626398/66276686-9964e780-e852-11e9-9465-e80c5139eed6.png)
+
+### Stop AMI from running
+
+If your AMI has previously been saved, terminating it will not delete it. You will only loose whatever you have done since saving/booting up your AMI. 
+ 
+On the Instances page, right click on your currently running AMI and select "Terminate":
 ![49_step](https://user-images.githubusercontent.com/10626398/66276687-9964e780-e852-11e9-946d-8d4d69c8f4e4.png)
+
+You'll now see this page. Select "Yes, Terminate":
 ![50_step](https://user-images.githubusercontent.com/10626398/66276688-9964e780-e852-11e9-870b-73cce785171f.png)
 
 
