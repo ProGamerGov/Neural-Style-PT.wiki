@@ -13,8 +13,9 @@
 
 [Loading A Saved AMI](https://github.com/ProGamerGov/neural-style-pt/wiki/AWS-Setup-Guide#loading-a-saved-ami)
 
-[Terminating/Stopping Your AMI From Running](https://github.com/ProGamerGov/neural-style-pt/wiki/AWS-Setup-Guide#stop-ami-from-running)
 
+[Terminating/Stopping Your AMI From Running](https://github.com/ProGamerGov/neural-style-pt/wiki/AWS-Setup-Guide#stop-ami-from-running)
+* Always stop/terminate an AMI/server that's running, when you aren't using it! It costs money to keep it running!
 
 ---
 
