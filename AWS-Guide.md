@@ -204,6 +204,13 @@ Sometimes AMIs can have issues when you first boot them, so I like to test for t
 
 ![38_step](https://user-images.githubusercontent.com/10626398/66276676-9833ba80-e852-11e9-91a9-69822368529a.png)
 
+This is the main issue I was checking for: 
+
+```
+ubuntu@ip-Address:~$ sudo apt-get install time
+E: Could not get lock /var/lib/dpkg/lock - open (11: Resource temporarily unavailable)
+E: Unable to lock the administration directory (/var/lib/dpkg/), is another process using it?
+```
 Even if that command doesn't have any issues, it's still a good idea to reboot just encase. You should do this every time you boot up your AMI:
 
 ![39_step](https://user-images.githubusercontent.com/10626398/66276677-9833ba80-e852-11e9-8974-f5a9f6c080de.png)
@@ -264,16 +271,3 @@ You'll now see this page. Select "Yes, Terminate":
 
 
 ---
-
-
-```
-ubuntu@ip-Address:~$ sudo apt-get install time
-E: Could not get lock /var/lib/dpkg/lock - open (11: Resource temporarily unavailable)
-E: Unable to lock the administration directory (/var/lib/dpkg/), is another process using it?
-```
-
-Then 
-
-```
-sudo reboot
-```
