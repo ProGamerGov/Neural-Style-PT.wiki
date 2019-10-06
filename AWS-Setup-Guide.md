@@ -65,6 +65,7 @@ Place putty.exe in this folder:
 C:\Program Files\PuTTY\PuTTY.exe
 ```
 
+It is possible to setup a Ubuntu AMI with a desktop GUI on AWS, and then you use some software that lets you use it like a normal home desktop PC remotely, but that is outside of the scope of this guide. A desktop GUI would also take away precious GPU resources from the projects you want to run. So, this is why we use WinSCP with the PuTTY terminal. 
 
 # AWS Account Creation
 
@@ -86,6 +87,8 @@ Pick your region based on wherever you think is cheapest and not whatever is clo
 * p2.8xlarge spot request instances have 8 Tesla K80 GPUs with 12GB of memory each. They normally cost around $2-$5 per hour.
 
 Then click on the "AMI-ID" of the AMI you want and it will take you to AWS' site. You are looking for an AMI that has: `hvm:ebs-ssd` under "Instance Type", and `amd64` under "Arch".
+
+I chose a Ubuntu 16.04 AMI for this guide (for compatibility reasons), but setup is the same for other Ubuntu versions.
 
 
 When you click on the links under AMI-ID, you'll be taken to this page (if you are already signed into AWS):
@@ -267,6 +270,8 @@ Now you can install whatever you want on your sever/AMI for later. If you wish t
 
 I recommend the Github and pip or just simply the pip guide for installing neural-style-pt.
 
+
+If you run into issues installing things, other people have probably run into those errors as well. So, use a search engine and see if anyone has posted how they fixed the issue. 
 
 ### Saving your AMI for later:
 
