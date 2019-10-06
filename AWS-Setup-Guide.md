@@ -1,6 +1,17 @@
-https://github.com/ProGamerGov/neural-style-pt/wiki/AWS-Setup-Guide#computer-setup
+[Computer Setup]https://github.com/ProGamerGov/neural-style-pt/wiki/AWS-Setup-Guide#computer-setup
+* What you need to do on your PC.
 
+[AWS Account Creation](https://github.com/ProGamerGov/neural-style-pt/wiki/AWS-Setup-Guide#aws-account-creation)
+* Create an AWS account.
 
+[Ubuntu AMI Selection](https://github.com/ProGamerGov/neural-style-pt/wiki/AWS-Setup-Guide#ami-selection)
+* Select an AMI in your desired region.
+
+[Saving Your Newly created AMI](https://github.com/ProGamerGov/neural-style-pt/wiki/AWS-Setup-Guide#saving-your-ami-for-later)
+
+[Loading A Saved AMI](https://github.com/ProGamerGov/neural-style-pt/wiki/AWS-Setup-Guide#loading-a-saved-ami)
+
+[Terminating/Stopping Your AMI From Running](https://github.com/ProGamerGov/neural-style-pt/wiki/AWS-Setup-Guide#stop-ami-from-running)
 
 
 
@@ -52,6 +63,8 @@ If you do not have an AWS already, go to https://aws.amazon.com/, and click on "
 ### AMI Selection
 
 Use this site to find the desired Ubuntu version in the region (zone) you want: https://cloud-images.ubuntu.com/locator/ec2/
+
+Pick your region based on wherever you think is cheapest and not whatever is closest to you. Make sure the region you pick has "p2.xlarge" spot instance available! 
 
 Then click on the "AMI-ID" of the AMI you want and it will take you to AWS' site. You are looking for an AMI that has: `hvm:ebs-ssd` under "Instance Type", and `amd64` under "Arch".
 
@@ -264,10 +277,16 @@ Click on "AMIs" on the left panel:
 
 ![46_step](https://user-images.githubusercontent.com/10626398/66276684-98cc5100-e852-11e9-9af2-695cbe9ad40a.png)
 
-Right click on the AMI that you want to launch: 
+Right click on the AMI that you want to launch and select "Spot Requests": 
 
 ![47_step](https://user-images.githubusercontent.com/10626398/66276685-98cc5100-e852-11e9-9936-5663fadfba59.png)
+
+Now, when you start up your saved instance, it's pretty much just like before, only you don't have to make a new key pair:
+
 ![48_step](https://user-images.githubusercontent.com/10626398/66276686-9964e780-e852-11e9-9465-e80c5139eed6.png)
+
+You do however have to replace the Hostname in your WinSCP session with the new IPv4 address from your newly launched spot request. 
+
 
 ### Stop AMI from running
 
