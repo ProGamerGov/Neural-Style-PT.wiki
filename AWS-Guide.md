@@ -77,11 +77,12 @@ You'll now see this page:
 
 ![7_step](https://user-images.githubusercontent.com/10626398/66276634-4ab74d80-e852-11e9-8041-a47b0b7f02ea.png)
 
-Change 8GB to something higher, like 32GB or 64GB:
+Change 8GB to something higher, like 32GB or 64GB, then click "Next: Add Tags":
 
 ![8_step](https://user-images.githubusercontent.com/10626398/66276635-4ee36b00-e852-11e9-8c44-86face0d0270.png)
 
-Then click "Next: Configure Security Group":
+Ignore this page. Click "Next: Configure Security Group":
+
 ![9_step](https://user-images.githubusercontent.com/10626398/66276637-50149800-e852-11e9-8eab-14994b2f3884.png)
 
 You'll now see this page: 
@@ -95,21 +96,68 @@ Under "Source" change "custom" to "My IP", then hit "Review and Launch":
 Make sure everything looks good, and the click "Launch": 
 
 ![12_step](https://user-images.githubusercontent.com/10626398/66276642-57d43c80-e852-11e9-834d-64ba2617679f.png)
+
+If you don't have an existing Key Pair, now is the time to create a new one:
 ![13_step](https://user-images.githubusercontent.com/10626398/66276643-59056980-e852-11e9-88ef-0a83e357a226.png)
+
+Give your new key pair a name, and then download it: 
+
 ![14_step](https://user-images.githubusercontent.com/10626398/66276644-5a369680-e852-11e9-873e-58143bfa379a.png)
+
+Open up WinSCP: 
+
 ![15_step](https://user-images.githubusercontent.com/10626398/66276646-5b67c380-e852-11e9-8f7b-f8b4eec1e1c0.png)
+
+Add "ubuntu" to the "User name" section, and then select advanced:
+
 ![16_step](https://user-images.githubusercontent.com/10626398/66276649-5dca1d80-e852-11e9-947b-ff3933a2925c.png)
+
+You'll now see WinSCP's advanced settings window:
+
 ![17_step](https://user-images.githubusercontent.com/10626398/66276651-5efb4a80-e852-11e9-9e5a-47eee28deb1c.png)
+
+Navigate to "authentication" by clicking the option on the left side of the window. Then click the 3 dots under the private key input section:
+
 ![18_step](https://user-images.githubusercontent.com/10626398/66276652-628ed180-e852-11e9-829e-18443f309aab.png)
+
+Now navigate to and select your private key that you previously downloaded from AWS:
+
 ![19_step](https://user-images.githubusercontent.com/10626398/66276653-64589500-e852-11e9-9b9c-5f62bb4f24b5.png)
+
+Select "Yes" for converting your private key to PuTTY's format: 
+
 ![20_step](https://user-images.githubusercontent.com/10626398/66276654-64589500-e852-11e9-85d3-1f15ff306dc9.png)
+
+Save the newly converted private key: 
+
 ![21_step](https://user-images.githubusercontent.com/10626398/66276689-9964e780-e852-11e9-849a-26432a44e501.png)
+
+Click "Okay":
+
 ![22_step](https://user-images.githubusercontent.com/10626398/66276690-9964e780-e852-11e9-868b-3153158b8c0b.png)
+
+Click "Okay":
+
 ![23_step](https://user-images.githubusercontent.com/10626398/66276691-9964e780-e852-11e9-9afd-a4048590412b.png)
+
+Now select "Save" and you'll see this screen: 
+
 ![24_step](https://user-images.githubusercontent.com/10626398/66276692-9964e780-e852-11e9-9099-30e2d6ef62b7.png)
+
+Give your new session a name: 
+
 ![25_step](https://user-images.githubusercontent.com/10626398/66276693-99fd7e00-e852-11e9-8e60-89a52334f844.png)
+
+Now go back to AWS and make sure that you have selected the key pair that you made, then click "Request Spot Instances":
+
 ![26_step](https://user-images.githubusercontent.com/10626398/66276694-99fd7e00-e852-11e9-8631-d1f57f3e97a1.png)
+
+You'll now see this screen. Click "View Spot Requests" on the right:
+
 ![27_step](https://user-images.githubusercontent.com/10626398/66276695-99fd7e00-e852-11e9-8218-8d8241a61d1e.png)
+
+You'll now see this screen: 
+
 ![28_step](https://user-images.githubusercontent.com/10626398/66276696-99fd7e00-e852-11e9-8a1a-3a65c09e0021.png)
 ![29_step](https://user-images.githubusercontent.com/10626398/66276697-99fd7e00-e852-11e9-8dfd-af75bc2e5ab8.png)
 ![30_step](https://user-images.githubusercontent.com/10626398/66276698-99fd7e00-e852-11e9-9d3b-c3aa01697dab.png)
