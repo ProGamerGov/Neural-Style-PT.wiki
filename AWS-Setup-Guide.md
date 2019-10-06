@@ -307,6 +307,13 @@ You'll now see this page. Select "Yes, Terminate":
 
 
 
+---
+
+If you ever end up on this AWS Console page: 
+
+![51_step](https://user-images.githubusercontent.com/10626398/66277358-6d4d6480-e85a-11e9-8a77-4bcfdf1e4b0b.png)
+
+Simply click on "EC2". 
 
 
 ---
