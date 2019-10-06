@@ -1,5 +1,13 @@
 ---
 
+If you have a Windows PC, but it lacks the hardware necessary to run the coding projects you want (ex: neural-style-pt), then this guide will help you use an AWS server like many artists in your position do.
+
+
+
+
+
+---
+
 [Computer Setup](https://github.com/ProGamerGov/neural-style-pt/wiki/AWS-Setup-Guide#computer-setup)
 * What you need to do on your PC.
 
@@ -72,6 +80,10 @@ If you do not have an AWS already, go to https://aws.amazon.com/, and click on "
 Use this site to find the desired Ubuntu version in the region (zone) you want: https://cloud-images.ubuntu.com/locator/ec2/
 
 Pick your region based on wherever you think is cheapest and not whatever is closest to you. Make sure the region you pick has "p2.xlarge" spot instance available! 
+
+* p2.xlarge instances have a single Tesla K80 GPU with 12GB of memory. They normally cost around $0.20-$0.30 per hour.
+
+* p2.8xlarge instances have 8 Tesla K80 GPUs with 12GB of memory each. They normally cost around $2-$5 per hour.
 
 Then click on the "AMI-ID" of the AMI you want and it will take you to AWS' site. You are looking for an AMI that has: `hvm:ebs-ssd` under "Instance Type", and `amd64` under "Arch".
 
