@@ -10,6 +10,7 @@
 * Select an AMI in your desired region.
 
 [Saving Your Newly created AMI](https://github.com/ProGamerGov/neural-style-pt/wiki/AWS-Setup-Guide#saving-your-ami-for-later)
+* Every time you boot it up after it's saved, it will be exactly as it was when you saved it. So don't worry about breaking thing once it's saved, because your mistakes aren't going to be saved. 
 
 [Loading A Saved AMI](https://github.com/ProGamerGov/neural-style-pt/wiki/AWS-Setup-Guide#loading-a-saved-ami)
 
