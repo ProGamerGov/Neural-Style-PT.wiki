@@ -41,6 +41,8 @@ C:\Program Files\PuTTY\PuTTY.exe
 If you do not have an AWS already, go to https://aws.amazon.com/, and click on "My Account" on the top right, and then select "AWS Management Console". Then create an account and sign in. 
 
 
+**REMEMBER TO MAKE SURE THAT YOU HAVE NOT LEFT YOUR AMI RUNNING WHEN NOT USING IT, BECAUSE YOU ARE PAYING BY THE MINUTE/HOUR!**
+
 
 ### AMI Selection
 
