@@ -1,11 +1,18 @@
 Download WinSCP: https://winscp.net/eng/download.php
 
-Go to https://aws.amazon.com/, and click on "My Account" on the top right, and then select "AWS Management Console". Create an account and sign in. 
+
+# AWS Account Creation
 
 
+If you do not have an AWS already, go to https://aws.amazon.com/, and click on "My Account" on the top right, and then select "AWS Management Console". Then create an account and sign in. 
+
+
+
+# AMI Selection
 
 Use this site to find the desired Ubuntu version in the region (zone) you want: https://cloud-images.ubuntu.com/locator/ec2/
-Then click on the "AMI-ID" of the AMI you want and it will take you to AWS' site. You are looking for an AMI that has: `hvm:ebs-ssd` under "Instance Type".
+
+Then click on the "AMI-ID" of the AMI you want and it will take you to AWS' site. You are looking for an AMI that has: `hvm:ebs-ssd` under "Instance Type", and `amd64` under "Arch".
 
 ---
 
