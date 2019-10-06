@@ -188,7 +188,7 @@ Once your AMI is fully booted, WinSCP will give you this message. Click "Yes":
 
 ![35_step](https://user-images.githubusercontent.com/10626398/66276703-9a961480-e852-11e9-869d-83d6a6779e21.png)
 
-You'll now see this screen:
+You'll now see this screen. You can easily move files back and fourth between your computer and the AMI/server by simply dragging them from the left/right window in WinSCP to the other window in WinSCP:
 
 ![36_step](https://user-images.githubusercontent.com/10626398/66276674-979b2400-e852-11e9-822f-4519c248e505.png)
 
@@ -222,6 +222,12 @@ After you run the reboot command, PuTTY will stop working and give an error, let
 WinSCP will keep looking for the server until it's rebooted. If it stops, you can make it start again:
 
 ![41_step](https://user-images.githubusercontent.com/10626398/66276679-98cc5100-e852-11e9-9c27-b26ec913bd36.png)
+
+
+Now you can install whatever you want on your sever/AMI for later. If you wish to install neural-style-pt, check out the installation guide here: https://github.com/ProGamerGov/neural-style-pt/blob/master/INSTALL.md
+
+I recommend the Github and pip or just simply the pip guide for installing neural-style-pt.
+
 
 ### Saving your AMI for later:
 
