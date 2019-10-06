@@ -1,3 +1,8 @@
+https://github.com/ProGamerGov/neural-style-pt/wiki/AWS-Setup-Guide#computer-setup
+
+
+
+
 
 # Computer Setup
 
