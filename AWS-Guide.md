@@ -1,4 +1,28 @@
-Download WinSCP: https://winscp.net/eng/download.php
+
+# Computer Setup
+
+First download WinSCP: https://winscp.net/eng/download.php
+
+
+
+Open up this link to download PuTTY: https://www.chiark.greenend.org.uk/~sgtatham/putty/latest.html
+
+Then scroll down to "putty.exe (the SSH and Telnet client itself)", and download either the 32bit or 64bit versions of PuTTY.exe (depending on your OS):
+
+
+
+Navigate to:
+
+C:\Program Files
+
+And create a folder called PuTTY:
+
+C:\Program Files\PuTTY
+
+Place putty.exe in this folder. 
+
+C:\Program Files\PuTTY\PuTTY.exe
+
 
 
 # AWS Account Creation
