@@ -1,4 +1,6 @@
-[Computer Setup]https://github.com/ProGamerGov/neural-style-pt/wiki/AWS-Setup-Guide#computer-setup
+---
+
+[Computer Setup](https://github.com/ProGamerGov/neural-style-pt/wiki/AWS-Setup-Guide#computer-setup)
 * What you need to do on your PC.
 
 [AWS Account Creation](https://github.com/ProGamerGov/neural-style-pt/wiki/AWS-Setup-Guide#aws-account-creation)
@@ -14,6 +16,9 @@
 [Terminating/Stopping Your AMI From Running](https://github.com/ProGamerGov/neural-style-pt/wiki/AWS-Setup-Guide#stop-ami-from-running)
 
 
+---
+
+---
 
 # Computer Setup
 
