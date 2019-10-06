@@ -9,6 +9,8 @@ Open up this link to download PuTTY: https://www.chiark.greenend.org.uk/~sgtatha
 
 Then scroll down to "putty.exe (the SSH and Telnet client itself)", and download either the 32bit or 64bit versions of PuTTY.exe (depending on your OS):
 
+![PuTTY](https://user-images.githubusercontent.com/10626398/66276536-69691480-e851-11e9-9225-6ed262f94906.png)
+
 
 
 Navigate to:
