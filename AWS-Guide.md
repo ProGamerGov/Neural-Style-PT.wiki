@@ -49,11 +49,8 @@ Use this site to find the desired Ubuntu version in the region (zone) you want: 
 Then click on the "AMI-ID" of the AMI you want and it will take you to AWS' site. You are looking for an AMI that has: `hvm:ebs-ssd` under "Instance Type", and `amd64` under "Arch".
 
 
+![1_step](https://user-images.githubusercontent.com/10626398/66276588-f0b68800-e851-11e9-80bf-36384d21c539.png)
 
-
-
-
-![1_step](https://user-images.githubusercontent.com/10626398/66276577-d54b7d00-e851-11e9-8474-a2ce76116d50.png)
 
 
 
