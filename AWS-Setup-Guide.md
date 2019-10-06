@@ -81,9 +81,9 @@ Use this site to find the desired Ubuntu version in the region (zone) you want: 
 
 Pick your region based on wherever you think is cheapest and not whatever is closest to you. Make sure the region you pick has "p2.xlarge" spot instance available! 
 
-* p2.xlarge instances have a single Tesla K80 GPU with 12GB of memory. They normally cost around $0.20-$0.30 per hour.
+* p2.xlarge spot request instances have a single Tesla K80 GPU with 12GB of memory. They normally cost around $0.20-$0.30 per hour.
 
-* p2.8xlarge instances have 8 Tesla K80 GPUs with 12GB of memory each. They normally cost around $2-$5 per hour.
+* p2.8xlarge spot request instances have 8 Tesla K80 GPUs with 12GB of memory each. They normally cost around $2-$5 per hour.
 
 Then click on the "AMI-ID" of the AMI you want and it will take you to AWS' site. You are looking for an AMI that has: `hvm:ebs-ssd` under "Instance Type", and `amd64` under "Arch".
 
@@ -227,7 +227,7 @@ Once your AMI is fully booted, WinSCP will give you this message. Click "Yes":
 
 ![35_step](https://user-images.githubusercontent.com/10626398/66276703-9a961480-e852-11e9-869d-83d6a6779e21.png)
 
-You'll now see this screen. You can easily move files back and fourth between your computer and the AMI/server by simply dragging them from the left/right window in WinSCP to the other window in WinSCP:
+You'll now see this screen. You can easily move files back and fourth between your computer and the AMI/server by simply dragging them from the left/right window in WinSCP to the other window in WinSCP. WinSCP does not automatically check for new files and other changes, so you'll have to use the green arrows at the top to refresh it:
 
 ![36_step](https://user-images.githubusercontent.com/10626398/66276674-979b2400-e852-11e9-822f-4519c248e505.png)
 
