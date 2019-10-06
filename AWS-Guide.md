@@ -53,17 +53,47 @@ When you click on the links under AMI-ID, you'll be taken to this page (if you a
 
 ![1_step](https://user-images.githubusercontent.com/10626398/66276588-f0b68800-e851-11e9-80bf-36384d21c539.png)
 
+Click on "all Instance types" from the top left and select "GPU instances": 
 
 ![2_step](https://user-images.githubusercontent.com/10626398/66276621-31ae9c80-e852-11e9-9b8a-7b546e303042.png)
+
+You'll now be shown this screen:
+
 ![3_step](https://user-images.githubusercontent.com/10626398/66276623-33786000-e852-11e9-9de9-f343329d5c78.png)
+
+Scroll down and select "p2.xlarge" and then click "Next: Configure Instance Details":
+
 ![4_step](https://user-images.githubusercontent.com/10626398/66276628-3ffcb880-e852-11e9-911b-8690f0071e41.png)
+
+You'll now see this page:
+
 ![5_step](https://user-images.githubusercontent.com/10626398/66276630-425f1280-e852-11e9-835c-c9a3bf0d0f5c.png)
+
+Click on the "Request Spot instances" checkbox, and put some like $1 for the "Maximum price", then click "Next: Add Storage":
+
 ![6_step](https://user-images.githubusercontent.com/10626398/66276632-4428d600-e852-11e9-9b6a-87e06dc5aa7c.png)
+
+You'll now see this page:
+
 ![7_step](https://user-images.githubusercontent.com/10626398/66276634-4ab74d80-e852-11e9-8041-a47b0b7f02ea.png)
+
+Change 8GB to something higher, like 32GB or 64GB:
+
 ![8_step](https://user-images.githubusercontent.com/10626398/66276635-4ee36b00-e852-11e9-8c44-86face0d0270.png)
+
+Then click "Next: Configure Security Group":
 ![9_step](https://user-images.githubusercontent.com/10626398/66276637-50149800-e852-11e9-8eab-14994b2f3884.png)
+
+You'll now see this page: 
+
 ![10_step](https://user-images.githubusercontent.com/10626398/66276640-5571e280-e852-11e9-8299-343760e437ce.png)
+
+Under "Source" change "custom" to "My IP", then hit "Review and Launch": 
+
 ![11_step](https://user-images.githubusercontent.com/10626398/66276641-56a30f80-e852-11e9-80f6-65178f27deef.png)
+
+Make sure everything looks good, and the click "Launch": 
+
 ![12_step](https://user-images.githubusercontent.com/10626398/66276642-57d43c80-e852-11e9-834d-64ba2617679f.png)
 ![13_step](https://user-images.githubusercontent.com/10626398/66276643-59056980-e852-11e9-88ef-0a83e357a226.png)
 ![14_step](https://user-images.githubusercontent.com/10626398/66276644-5a369680-e852-11e9-873e-58143bfa379a.png)
