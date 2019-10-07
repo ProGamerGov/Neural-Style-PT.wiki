@@ -27,6 +27,8 @@ If you have a Windows PC, but it lacks the hardware necessary to run the coding 
 * Always stop/terminate an AMI/server that's running, when you aren't using it! It costs money to keep it running!
 
 
+[Miscellaneous](https://github.com/ProGamerGov/neural-style-pt/wiki/AWS-Setup-Guide#miscellaneous)
+
 ---
 
 [Driver Stuff](https://github.com/ProGamerGov/neural-style-pt/wiki/AWS-Setup-Guide#driver-issues-updatingfixinginstallation)
