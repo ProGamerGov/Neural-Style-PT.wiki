@@ -1,6 +1,6 @@
 ---
 
-If you have a Windows PC, but it lacks the hardware necessary to run the coding projects you want (ex: neural-style-pt), then this guide will help you use an AWS server like many artists in your position do.
+If you have a Windows PC, but it lacks the hardware necessary to run the coding projects you want to use (ex: neural-style-pt), then this guide will help you use an AWS server like many artists in your position do.
 
 
 
