@@ -326,11 +326,23 @@ You'll now see this page. Select "Yes, Terminate":
 
 ---
 
+# Miscellaneous
+
 If you ever end up on this AWS Console page: 
 
 ![51_step](https://user-images.githubusercontent.com/10626398/66277358-6d4d6480-e85a-11e9-8a77-4bcfdf1e4b0b.png)
 
 Simply click on "EC2". 
+
+
+---
+
+# Driver Issues Updating/Fixing/Installation: 
+
+
+I found the CUDA driver installation guide from here to be useful for installing/updating drivers for PyTorch: https://askubuntu.com/questions/1077061/how-do-i-install-nvidia-and-cuda-drivers-into-ubuntu/1077063#1077063
+
+There may be better or more applicable guides elsewhere for drivers, but you'll have to search for them.
 
 
 ---
