@@ -237,7 +237,7 @@ Once your AMI is fully booted, WinSCP will give you this message. Click "Yes":
 
 ![35_step](https://user-images.githubusercontent.com/10626398/66276703-9a961480-e852-11e9-869d-83d6a6779e21.png)
 
-You'll now see this screen. You can easily move files back and fourth between your computer and the AMI/server by simply dragging them from the left/right window in WinSCP to the other window in WinSCP. WinSCP does not automatically check for new files and other changes, so you'll have to use the green arrows at the top to refresh it:
+You'll now see this screen. You can easily move files back and fourth between your computer and the AMI/server by simply dragging them from the left/right window in WinSCP to the other window in WinSCP. WinSCP does not automatically check for new files and other changes, so you'll have to use the green arrows at the top to refresh it when creating new files like images:
 
 ![36_step](https://user-images.githubusercontent.com/10626398/66276674-979b2400-e852-11e9-822f-4519c248e505.png)
 
