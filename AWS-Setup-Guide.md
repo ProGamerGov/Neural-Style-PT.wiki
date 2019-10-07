@@ -39,7 +39,7 @@ If you have a Windows PC, but it lacks the hardware necessary to run the coding 
 
 # Computer Setup
 
-First download WinSCP: https://winscp.net/eng/download.php
+First download and install WinSCP: https://winscp.net/eng/download.php
 
 
 
