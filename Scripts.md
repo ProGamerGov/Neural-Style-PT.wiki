@@ -1,5 +1,9 @@
 ---
 
+These are scripts which can be used to enhance neural-style-pt's capabilities.
+
+---
+
 [Multiscale-Resolution-Scripts](https://github.com/ProGamerGov/Multiscale-Resolution-Scripts)
 
 * A set of multires/multiscale resolution scripts which can easily be used with neural-style-pt and neural-style.
