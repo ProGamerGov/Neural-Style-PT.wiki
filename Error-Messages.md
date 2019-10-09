@@ -5,6 +5,112 @@
 ---
 
 
+
+
+
+### Windows: 
+
+
+```
+C:\WINDOWS\system32>pip3 install neural-style
+Collecting neural-style
+  Using cached https://files.pythonhosted.org/packages/81/6c/64001244d8574dbf425049812461c6ccd475b564a549a232a2489ed82d31/neural_style-0.4.9-py2.py3-none-any.whl
+Requirement already satisfied: torch in c:\users\user\appdata\local\programs\python\python37\lib\site-packages (from neural-style) (1.2.0)
+Requirement already satisfied: pillow in c:\users\user\appdata\local\programs\python\python37\lib\site-packages (from neural-style) (6.2.0)
+Requirement already satisfied: torchvision in c:\users\user\appdata\local\programs\python\python37\lib\site-packages (from neural-style) (0.4.0)
+Requirement already satisfied: numpy in c:\users\user\appdata\local\programs\python\python37\lib\site-packages (from torch->neural-style) (1.17.2)
+Requirement already satisfied: six in c:\users\user\appdata\local\programs\python\python37\lib\site-packages (from torchvision->neural-style) (1.12.0)
+Installing collected packages: neural-style
+Successfully installed neural-style-0.4.9
+
+C:\WINDOWS\system32>neural-style
+'neural-style' is not recognized as an internal or external command,
+operable program or batch file.
+
+C:\WINDOWS\system32>pip3 uninstall torch torchvision
+Uninstalling torch-1.2.0:
+  Would remove:
+    c:\users\user\appdata\local\programs\python\python37\lib\site-packages\caffe2\*
+    c:\users\user\appdata\local\programs\python\python37\lib\site-packages\torch-1.2.0.dist-info\*
+    c:\users\user\appdata\local\programs\python\python37\lib\site-packages\torch\*
+    c:\users\user\appdata\local\programs\python\python37\scripts\convert-caffe2-to-onnx.exe
+    c:\users\user\appdata\local\programs\python\python37\scripts\convert-onnx-to-caffe2.exe
+Proceed (y/n)? y
+  Successfully uninstalled torch-1.2.0
+Uninstalling torchvision-0.4.0:
+  Would remove:
+    c:\users\user\appdata\local\programs\python\python37\lib\site-packages\torchvision-0.4.0.dist-info\*
+    c:\users\user\appdata\local\programs\python\python37\lib\site-packages\torchvision\*
+Proceed (y/n)? y
+  Successfully uninstalled torchvision-0.4.0
+
+C:\WINDOWS\system32>pip3 uninstall neural-style
+Uninstalling neural-style-0.4.9:
+  Would remove:
+    c:\users\user\appdata\local\programs\python\python37\lib\site-packages\loader\*
+    c:\users\user\appdata\local\programs\python\python37\lib\site-packages\neural_style-0.4.9.dist-info\*
+    c:\users\user\appdata\local\programs\python\python37\scripts\neural-style
+Proceed (y/n)? y
+  Successfully uninstalled neural-style-0.4.9
+
+C:\WINDOWS\system32>pip3 install neural-style
+Collecting neural-style
+  Using cached https://files.pythonhosted.org/packages/81/6c/64001244d8574dbf425049812461c6ccd475b564a549a232a2489ed82d31/neural_style-0.4.9-py2.py3-none-any.whl
+Collecting torchvision (from neural-style)
+  Using cached https://files.pythonhosted.org/packages/b7/ff/091b4503d5f228bd1120db784e2c071617211b965a8a78018e75750c7199/torchvision-0.3.0-cp37-cp37m-win_amd64.whl
+Requirement already satisfied: pillow in c:\users\user\appdata\local\programs\python\python37\lib\site-packages (from neural-style) (6.2.0)
+Collecting torch (from neural-style)
+  Using cached https://files.pythonhosted.org/packages/f8/02/880b468bd382dc79896eaecbeb8ce95e9c4b99a24902874a2cef0b562cea/torch-0.1.2.post2.tar.gz
+Requirement already satisfied: numpy in c:\users\user\appdata\local\programs\python\python37\lib\site-packages (from torchvision->neural-style) (1.17.2)
+Requirement already satisfied: six in c:\users\user\appdata\local\programs\python\python37\lib\site-packages (from torchvision->neural-style) (1.12.0)
+Requirement already satisfied: pyyaml in c:\users\user\appdata\local\programs\python\python37\lib\site-packages (from torch->neural-style) (5.1.2)
+ERROR: torchvision 0.3.0 has requirement torch>=1.1.0, but you'll have torch 0.1.2.post2 which is incompatible.
+Installing collected packages: torch, torchvision, neural-style
+  Running setup.py install for torch ... error
+    ERROR: Command errored out with exit status 1:
+     command: 'c:\users\user\appdata\local\programs\python\python37\python.exe' -u -c 'import sys, setuptools, tokenize; sys.argv[0] = '"'"'C:\\Users\\user\\AppData\\Local\\Temp\\pip-install-7lcu44qh\\torch\\setup.py'"'"'; __file__='"'"'C:\\Users\\user\\AppData\\Local\\Temp\\pip-install-7lcu44qh\\torch\\setup.py'"'"';f=getattr(tokenize, '"'"'open'"'"', open)(__file__);code=f.read().replace('"'"'\r\n'"'"', '"'"'\n'"'"');f.close();exec(compile(code, __file__, '"'"'exec'"'"'))' install --record 'C:\Users\user\AppData\Local\Temp\pip-record-1zqghozb\install-record.txt' --single-version-externally-managed --compile
+         cwd: C:\Users\user\AppData\Local\Temp\pip-install-7lcu44qh\torch\
+    Complete output (23 lines):
+    running install
+    running build_deps
+    Traceback (most recent call last):
+      File "<string>", line 1, in <module>
+      File "C:\Users\user\AppData\Local\Temp\pip-install-7lcu44qh\torch\setup.py", line 265, in <module>
+        description="Tensors and Dynamic neural networks in Python with strong GPU acceleration",
+      File "c:\users\user\appdata\local\programs\python\python37\lib\site-packages\setuptools\__init__.py", line 145, in setup
+        return distutils.core.setup(**attrs)
+      File "c:\users\user\appdata\local\programs\python\python37\lib\distutils\core.py", line 148, in setup
+        dist.run_commands()
+      File "c:\users\user\appdata\local\programs\python\python37\lib\distutils\dist.py", line 966, in run_commands
+        self.run_command(cmd)
+      File "c:\users\user\appdata\local\programs\python\python37\lib\distutils\dist.py", line 985, in run_command
+        cmd_obj.run()
+      File "C:\Users\user\AppData\Local\Temp\pip-install-7lcu44qh\torch\setup.py", line 99, in run
+        self.run_command('build_deps')
+      File "c:\users\user\appdata\local\programs\python\python37\lib\distutils\cmd.py", line 313, in run_command
+        self.distribution.run_command(command)
+      File "c:\users\user\appdata\local\programs\python\python37\lib\distutils\dist.py", line 985, in run_command
+        cmd_obj.run()
+      File "C:\Users\user\AppData\Local\Temp\pip-install-7lcu44qh\torch\setup.py", line 51, in run
+        from tools.nnwrap import generate_wrappers as generate_nn_wrappers
+    ModuleNotFoundError: No module named 'tools.nnwrap'
+    ----------------------------------------
+ERROR: Command errored out with exit status 1: 'c:\users\user\appdata\local\programs\python\python37\python.exe' -u -c 'import sys, setuptools, tokenize; sys.argv[0] = '"'"'C:\\Users\\user\\AppData\\Local\\Temp\\pip-install-7lcu44qh\\torch\\setup.py'"'"'; __file__='"'"'C:\\Users\\user\\AppData\\Local\\Temp\\pip-install-7lcu44qh\\torch\\setup.py'"'"';f=getattr(tokenize, '"'"'open'"'"', open)(__file__);code=f.read().replace('"'"'\r\n'"'"', '"'"'\n'"'"');f.close();exec(compile(code, __file__, '"'"'exec'"'"'))' install --record 'C:\Users\user\AppData\Local\Temp\pip-record-1zqghozb\install-record.txt' --single-version-externally-managed --compile Check the logs for full command output.
+
+C:\WINDOWS\system32>
+```
+
+**Solution:** Due to an issue with the PyTorch package, you'll have to first visit https://pytorch.org/ to get the correct pip3 command to install Torch on Windows. Ex: `pip3 install torch===1.2.0 torchvision===0.4.0 -f https://download.pytorch.org/whl/torch_stable.html`
+
+See the [neural-style-pt Windows Installation Guide](https://github.com/ProGamerGov/neural-style-pt/blob/master/INSTALL.md#windows-installation) for more details.
+
+
+
+```
+```
+
+**Solution:** Unknown
+
 ### Permission Issues:
 
 ```
