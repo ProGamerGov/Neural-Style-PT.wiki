@@ -15,47 +15,6 @@
 C:\WINDOWS\system32>pip3 install neural-style
 Collecting neural-style
   Using cached https://files.pythonhosted.org/packages/81/6c/64001244d8574dbf425049812461c6ccd475b564a549a232a2489ed82d31/neural_style-0.4.9-py2.py3-none-any.whl
-Requirement already satisfied: torch in c:\users\user\appdata\local\programs\python\python37\lib\site-packages (from neural-style) (1.2.0)
-Requirement already satisfied: pillow in c:\users\user\appdata\local\programs\python\python37\lib\site-packages (from neural-style) (6.2.0)
-Requirement already satisfied: torchvision in c:\users\user\appdata\local\programs\python\python37\lib\site-packages (from neural-style) (0.4.0)
-Requirement already satisfied: numpy in c:\users\user\appdata\local\programs\python\python37\lib\site-packages (from torch->neural-style) (1.17.2)
-Requirement already satisfied: six in c:\users\user\appdata\local\programs\python\python37\lib\site-packages (from torchvision->neural-style) (1.12.0)
-Installing collected packages: neural-style
-Successfully installed neural-style-0.4.9
-
-C:\WINDOWS\system32>neural-style
-'neural-style' is not recognized as an internal or external command,
-operable program or batch file.
-
-C:\WINDOWS\system32>pip3 uninstall torch torchvision
-Uninstalling torch-1.2.0:
-  Would remove:
-    c:\users\user\appdata\local\programs\python\python37\lib\site-packages\caffe2\*
-    c:\users\user\appdata\local\programs\python\python37\lib\site-packages\torch-1.2.0.dist-info\*
-    c:\users\user\appdata\local\programs\python\python37\lib\site-packages\torch\*
-    c:\users\user\appdata\local\programs\python\python37\scripts\convert-caffe2-to-onnx.exe
-    c:\users\user\appdata\local\programs\python\python37\scripts\convert-onnx-to-caffe2.exe
-Proceed (y/n)? y
-  Successfully uninstalled torch-1.2.0
-Uninstalling torchvision-0.4.0:
-  Would remove:
-    c:\users\user\appdata\local\programs\python\python37\lib\site-packages\torchvision-0.4.0.dist-info\*
-    c:\users\user\appdata\local\programs\python\python37\lib\site-packages\torchvision\*
-Proceed (y/n)? y
-  Successfully uninstalled torchvision-0.4.0
-
-C:\WINDOWS\system32>pip3 uninstall neural-style
-Uninstalling neural-style-0.4.9:
-  Would remove:
-    c:\users\user\appdata\local\programs\python\python37\lib\site-packages\loader\*
-    c:\users\user\appdata\local\programs\python\python37\lib\site-packages\neural_style-0.4.9.dist-info\*
-    c:\users\user\appdata\local\programs\python\python37\scripts\neural-style
-Proceed (y/n)? y
-  Successfully uninstalled neural-style-0.4.9
-
-C:\WINDOWS\system32>pip3 install neural-style
-Collecting neural-style
-  Using cached https://files.pythonhosted.org/packages/81/6c/64001244d8574dbf425049812461c6ccd475b564a549a232a2489ed82d31/neural_style-0.4.9-py2.py3-none-any.whl
 Collecting torchvision (from neural-style)
   Using cached https://files.pythonhosted.org/packages/b7/ff/091b4503d5f228bd1120db784e2c071617211b965a8a78018e75750c7199/torchvision-0.3.0-cp37-cp37m-win_amd64.whl
 Requirement already satisfied: pillow in c:\users\user\appdata\local\programs\python\python37\lib\site-packages (from neural-style) (6.2.0)
@@ -107,6 +66,9 @@ See the [neural-style-pt Windows Installation Guide](https://github.com/ProGamer
 
 
 ```
+C:\WINDOWS\system32>neural-style
+'neural-style' is not recognized as an internal or external command,
+operable program or batch file.
 ```
 
 **Solution:** Unknown
