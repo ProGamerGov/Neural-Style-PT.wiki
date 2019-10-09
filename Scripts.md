@@ -1,6 +1,6 @@
 ---
 
-[](https://github.com/ProGamerGov/Multiscale-Resolution-Scripts)
+[Multiscale-Resolution-Scripts](https://github.com/ProGamerGov/Multiscale-Resolution-Scripts)
 
 * A set of multires/multiscale resolution scripts which can easily be used with neural-style-pt and neural-style.
 
