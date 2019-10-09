@@ -18,6 +18,15 @@ These are scripts which can be used to enhance neural-style-pt's capabilities.
 
 * Neural-Zoom let's you create an "infinite zoom" effect with Neural-Style, and other style transfer projects. 
 
+
+---
+
+[pytorch-convis
+](https://github.com/ProGamerGov/pytorch-convis)
+
+
+* A tool to visualize convolutional layer activations on an input image. 
+
 ---
 
 [Neural-Tools](https://github.com/ProGamerGov/Neural-Tools)
