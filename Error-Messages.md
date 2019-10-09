@@ -4,6 +4,11 @@
 
 ---
 
+Remember to try updating to the latest version of neural-style-pt, if you have not done so already, to see if that resolves your issue. 
+
+
+
+---
 
 
 
