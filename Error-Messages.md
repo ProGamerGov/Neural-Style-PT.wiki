@@ -64,6 +64,7 @@ C:\WINDOWS\system32>
 See the [neural-style-pt Windows Installation Guide](https://github.com/ProGamerGov/neural-style-pt/blob/master/INSTALL.md#windows-installation) for more details.
 
 
+---
 
 ```
 C:\WINDOWS\system32>neural-style
@@ -73,6 +74,8 @@ operable program or batch file.
 
 **Solution:** Unknown
 
+---
+
 ### Permission Issues:
 
 ```
@@ -80,6 +83,8 @@ operable program or batch file.
 ```
 
 **Solution:** Run `chmod u+x ./starry_stanford.sh`.
+
+---
 
 ### `-gpu` Issues:
 
@@ -111,6 +116,7 @@ RuntimeError: CUDA error: invalid device ordinal
 
 **Cause:** You listed/gave a device number to `-gpu` that doesn't exist.
 
+---
 
 ### Image size issues
 
@@ -154,6 +160,7 @@ RuntimeError: Given input size: (512x1x1). Calculated output size: (512x0x0). Ou
 
 **Cause:** The value used for `-image_size` is too small.
 
+---
 
 ### Incorrect Layer Names
 
@@ -184,6 +191,8 @@ AttributeError: 'int' object has no attribute 'backward'
 ```
 
 **Solution:** If you were using the nin_imagenet.pth (NIN) model, you either forgot to specify the layers to use with `-content_layers` `-style_layers`, or you used invalid layers. NIN has different layer names than the VGG models.  
+
+---
 
 ### Driver Errors:
 
