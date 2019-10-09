@@ -8,6 +8,8 @@ Welcome to the neural-style-pt wiki!
 
 * [AWS Setup Guide](https://github.com/ProGamerGov/neural-style-pt/wiki/AWS-Setup-Guide)
 
+* [Scripts That Enhance neural-style-pt](https://github.com/ProGamerGov/neural-style-pt/wiki/Scripts)
+
 * [Converting Caffemodels To PyTorch](https://github.com/ProGamerGov/neural-style-pt/wiki/Converting-Caffemodels-To-PyTorch)
 
 * [The neural-style Wiki](https://github.com/jcjohnson/neural-style/wiki)
