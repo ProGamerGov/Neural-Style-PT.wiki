@@ -89,9 +89,11 @@ Use this site to find the desired Ubuntu version in the region (zone) you want: 
 
 Pick your region based on wherever you think is cheapest and not whatever is closest to you. Make sure the region you pick has "p2.xlarge" spot instance available! 
 
-* p2.xlarge spot request instances have a single Tesla K80 GPU with 12GB of memory. They normally cost around $0.20-$0.30 per hour.
+* p2.xlarge spot request instances have a single Tesla K80 GPU with 12GB of memory. They normally cost around $0.20-$0.30 per hour, depending on the region you pick.
 
-* p2.8xlarge spot request instances have 8 Tesla K80 GPUs with 12GB of memory each. They normally cost around $2-$5 per hour.
+* p2.8xlarge spot request instances have 8 Tesla K80 GPUs with 12GB of memory each. They normally cost around $2-$5 per hour, depending on the region you pick.
+
+If you make your AMI in one region and later find out it's cheaper in another region, you can just copy your completed AMI to that cheaper region.
 
 Then click on the "AMI-ID" of the AMI you want and it will take you to AWS' site. You are looking for an AMI that has: `hvm:ebs-ssd` under "Instance Type", and `amd64` under "Arch".
 
