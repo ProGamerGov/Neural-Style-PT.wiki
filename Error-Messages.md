@@ -251,4 +251,59 @@ of the CUDA driver.
 
 **Solution:** You will need to update your drivers if you wish to use the downloaded version of PyTorch. This guide may be helpful for resolving the issue: https://askubuntu.com/questions/1077061/how-do-i-install-nvidia-and-cuda-drivers-into-ubuntu/1077063#1077063
 
+
+---
+
+
+```
+  File "/usr/local/lib/python3.5/dist-packages/torch/nn/modules/module.py", line 426, in to
+    return self._apply(convert)
+  File "/usr/local/lib/python3.5/dist-packages/torch/nn/modules/module.py", line 202, in _apply
+    module._apply(fn)
+  File "/usr/local/lib/python3.5/dist-packages/torch/nn/modules/module.py", line 224, in _apply
+    param_applied = fn(param)
+  File "/usr/local/lib/python3.5/dist-packages/torch/nn/modules/module.py", line 424, in convert
+    return t.to(device, dtype if t.is_floating_point() else None, non_blocking)
+  File "/usr/local/lib/python3.5/dist-packages/torch/cuda/__init__.py", line 192, in _lazy_init
+    _check_driver()
+  File "/usr/local/lib/python3.5/dist-packages/torch/cuda/__init__.py", line 102, in _check_driver
+    http://www.nvidia.com/Download/index.aspx""")
+AssertionError:
+Found no NVIDIA driver on your system. Please check that you
+have an NVIDIA GPU and installed a driver from
+http://www.nvidia.com/Download/index.aspx
+```
+
+```
+VGG-19 Architecture Detected
+Successfully loaded models/vgg19-d01eb7cb.pth
+Traceback (most recent call last):
+  File "neural_style.py", line 455, in <module>
+    main()
+  File "neural_style.py", line 59, in main
+    cnn, layerList = loadCaffemodel(params.model_file, params.pooling, params.gpu, params.disable_check)
+  File "/home/ubuntu/neural-style-pt/CaffeLoader.py", line 249, in loadCaffemodel
+    cnn = cnn.cuda()
+  File "/usr/local/lib/python3.5/dist-packages/torch/nn/modules/module.py", line 305, in cuda
+    return self._apply(lambda t: t.cuda(device))
+  File "/usr/local/lib/python3.5/dist-packages/torch/nn/modules/module.py", line 202, in _apply
+    module._apply(fn)
+  File "/usr/local/lib/python3.5/dist-packages/torch/nn/modules/module.py", line 202, in _apply
+    module._apply(fn)
+  File "/usr/local/lib/python3.5/dist-packages/torch/nn/modules/module.py", line 224, in _apply
+    param_applied = fn(param)
+  File "/usr/local/lib/python3.5/dist-packages/torch/nn/modules/module.py", line 305, in <lambda>
+    return self._apply(lambda t: t.cuda(device))
+  File "/usr/local/lib/python3.5/dist-packages/torch/cuda/__init__.py", line 192, in _lazy_init
+    _check_driver()
+  File "/usr/local/lib/python3.5/dist-packages/torch/cuda/__init__.py", line 102, in _check_driver
+    http://www.nvidia.com/Download/index.aspx""")
+AssertionError:
+Found no NVIDIA driver on your system. Please check that you
+have an NVIDIA GPU and installed a driver from
+http://www.nvidia.com/Download/index.aspx
+```
+
+**Solution:** Install the latest NVIDIA drivers. 
+
 ---
