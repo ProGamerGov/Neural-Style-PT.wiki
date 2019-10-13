@@ -89,6 +89,12 @@ operable program or batch file.
 
 **Solution:** Run `chmod u+x ./starry_stanford.sh`.
 
+```
+ -bash: ./starry_stanford_bigger.sh: Permission denied
+```
+
+**Solution:** Run `chmod u+x ./starry_stanford_bigger.sh`.
+
 ---
 
 ### `-gpu` Issues:
