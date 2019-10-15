@@ -2,6 +2,17 @@
 
 These are scripts which can be used to enhance neural-style-pt's capabilities.
 
+
+---
+
+[neural_style_labels.py](https://gist.github.com/ProGamerGov/8eb4cd6ba54e1c8273a754b665275bdd)
+
+* A modified version of neural_style.py that prints what it thinks the content image contains, and then what it thinks the image being stylized is. 
+
+* Every time the loss values are printed to the terminal, what it thinks the current image being stylized is.
+
+* Label file is included in gist for default VGG-16, and VGG-19 models.
+
 ---
 
 [Multiscale-Resolution-Scripts](https://github.com/ProGamerGov/Multiscale-Resolution-Scripts)
