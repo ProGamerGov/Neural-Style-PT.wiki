@@ -1,6 +1,6 @@
 ---
 
-##Multi-Scale Resolution:
+## Multi-Scale Resolution:
 
 When starting off, you want to maximize quality by using the L-BFGS optimizer and a non-pruned VGG model. After the image size gets too large and runs out of memory, then you start using Adam. After that runs out of memory, then you transition to the channel pruning/NIN models with Adam.
 
