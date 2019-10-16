@@ -6,4 +6,7 @@ When starting off, you want to maximize quality by using the L-BFGS optimizer an
 
 If you want to repeat the multiscale resolution script a few times to enhance output image quality, then you go back to step 1 when L-BFGS and your non-pruned VGG model run out of memory. This helps maximize output image quality.
 
+
+
+CNNs like VGG models are biased towards texture: https://arxiv.org/abs/1811.12231
 ---
