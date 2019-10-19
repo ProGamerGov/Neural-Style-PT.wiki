@@ -13,3 +13,5 @@ Welcome to the neural-style-pt wiki!
 * [Converting Caffemodels To PyTorch](https://github.com/ProGamerGov/neural-style-pt/wiki/Converting-Caffemodels-To-PyTorch)
 
 * [The neural-style Wiki](https://github.com/jcjohnson/neural-style/wiki)
+
+* [The neural-tools Wiki](https://github.com/ProGamerGov/Neural-Tools/wiki)
