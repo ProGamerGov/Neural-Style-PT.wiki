@@ -15,3 +15,5 @@ Welcome to the neural-style-pt wiki!
 * [The neural-style Wiki](https://github.com/jcjohnson/neural-style/wiki)
 
 * [The neural-tools Wiki](https://github.com/ProGamerGov/Neural-Tools/wiki)
+
+* [List of User Created Multiscale Generation/Resolution Script Examples](https://github.com/ProGamerGov/Multiscale-Resolution-Scripts/wiki/Bash-Scripts)
