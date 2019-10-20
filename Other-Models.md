@@ -4,6 +4,8 @@ Currently, the following models are supported in addition to the default models:
 
 You can download any of these models that I have converted from Caffe to PyTorch here: https://drive.google.com/open?id=1i_KTrsCm4hr5gKQj-jCDicBERFmpgXmF
 
+* Please note that the `VGG16-Stylized-ImageNet` model requires around a power of 2 increase to both content and style weights to achieve good results. 
+
 ---
 
 The `fcn32s-heavy-pascal` and `nyud-fcn32s-color-heavy` models come from here: https://github.com/shelhamer/fcn.berkeleyvision.org
