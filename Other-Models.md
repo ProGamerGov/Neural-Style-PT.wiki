@@ -5,3 +5,13 @@ Currently, the following models are supported in addition to the default models:
 You can download any of these models that I have converted from Caffe to PyTorch here: https://drive.google.com/open?id=1i_KTrsCm4hr5gKQj-jCDicBERFmpgXmF
 
 ---
+
+The `fcn32s-heavy-pascal` and `nyud-fcn32s-color-heavy` models come from here: https://github.com/shelhamer/fcn.berkeleyvision.org
+
+The `vgg16_places365` and `vgg16_hybrid1365` models come from here: https://github.com/CSAILVision/places365 
+
+The `VGG16_SOD_finetune` model comes from here: https://www.cs.bu.edu/groups/ivc/Subitizing/model/VGG16/
+
+The `channel_pruning` comes from here: https://github.com/yihui-he/channel-pruning/
+
+---
