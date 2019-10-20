@@ -12,6 +12,6 @@ The `vgg16_places365` and `vgg16_hybrid1365` models come from here: https://gith
 
 The `VGG16_SOD_finetune` model comes from here: https://www.cs.bu.edu/groups/ivc/Subitizing/model/VGG16/
 
-The `channel_pruning` comes from here: https://github.com/yihui-he/channel-pruning/
+The `channel_pruning` model comes from here: https://github.com/yihui-he/channel-pruning/
 
 ---
