@@ -14,4 +14,6 @@ The `VGG16_SOD_finetune` model comes from here: https://www.cs.bu.edu/groups/ivc
 
 The `channel_pruning` model comes from here: https://github.com/yihui-he/channel-pruning/
 
+* https://arxiv.org/abs/1707.06168
+
 ---
