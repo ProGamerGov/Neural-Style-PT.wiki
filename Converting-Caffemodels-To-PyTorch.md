@@ -30,6 +30,10 @@ You can follow the setup guide from [Neural-Style's INSTALL.md](https://github.c
 
 ## PyTorch: 
 
+```
+pip3 install torch==0.4.1 torchvision==0.2.1
+```
+
 For PyTorch, only the Torch and Torchvision packages are required. 
 
 You can follow the setup guide from [Neural-Style-PT's INSTALL.md](https://github.com/ProGamerGov/neural-style-pt/blob/master/INSTALL.md) (omitting the Neural-Style-PT specific parts), to get the required PyTorch packages for model conversion. 
