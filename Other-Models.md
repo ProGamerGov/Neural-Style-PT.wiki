@@ -36,3 +36,21 @@ Basic command:
 Source:
 
 ---
+
+
+**CNN Object Proposal Models for Salient Object Detection** by **VGG16_SOD_finetune team**
+
+Similar to VGG-ILSVRC-16, but tends to create more smooth/clean results. Same resource usage as VGG-16. Released in 2016.
+
+Model file: VGG16_SOD_finetune.pth 
+
+Layers used: relu1_1,relu2_1,relu3_1,relu4_1,relu5_1
+
+Basic command:
+
+    python3 neural_style.py -style_image [image1] -content_image [image2] -output_image [outimage] -model_file models/VGG16_SOD_finetune.pth -content_layers relu1_1,relu2_1,relu3_1,relu4_1,relu5_1 -style_layers relu1_1,relu2_1,relu3_1,relu4_1,relu5_1
+
+
+Source: 
+
+---
