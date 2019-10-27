@@ -20,7 +20,7 @@ To use the newly installed models you'll have to call them with the `-model_file
 
 ---
 
-###**VGG-19** by **VGG team**
+### **VGG-19** by **VGG team**
 
 The standard caffemodel from the original neural style converted to PyTorch, this one is installed with the included model download script.
 
