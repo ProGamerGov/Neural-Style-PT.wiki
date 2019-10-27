@@ -6,7 +6,7 @@ While neural-style-pt comes with 3 default models already, you may wish to use o
 
 ### Installing new models
 
-All of the models listed below in neural-style-pt's model zoo are available for download here: https://drive.google.com/open?id=1OGKfoIehp2MiJL2Iq_8VMTy76L6waGC8
+All of the models listed below in neural-style-pt's model zoo are **available for download here**: https://drive.google.com/open?id=1OGKfoIehp2MiJL2Iq_8VMTy76L6waGC8
 
 After downloading the models, it is recommended that you place them into your model directory for ease of use.
 
