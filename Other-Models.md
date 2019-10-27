@@ -18,6 +18,27 @@ Currently, the following models are officially supported by neural-style-pt in a
 
 To use the newly installed models you'll have to call them with the `-model_file` parameter using: `-model_file models/[modelname]`. You may have to use different layers with `-content_layers` and `-style_layers`, depending on the model.
 
+
+* [](https://github.com/ProGamerGov/neural-style-pt/wiki/Other-Models#vgg-19-by-vgg-team)
+
+* [](https://github.com/ProGamerGov/neural-style-pt/wiki/Other-Models#vgg-16-by-vgg-team)
+
+* [](https://github.com/ProGamerGov/neural-style-pt/wiki/Other-Models#nin)
+
+* [](https://github.com/ProGamerGov/neural-style-pt/wiki/Other-Models#cnn-object-proposal-models-for-salient-object-detection-by-vgg16_sod_finetune-team)
+
+* [](https://github.com/ProGamerGov/neural-style-pt/wiki/Other-Models#vgg16-stylized-imagenet-from-imagenet-trained-cnns-are-biased-towards-texture-increasing-shape-bias-improves-accuracy-and-robustness)
+
+* [](https://github.com/ProGamerGov/neural-style-pt/wiki/Other-Models#vgg-16-places365-by-mit)
+
+* [](https://github.com/ProGamerGov/neural-style-pt/wiki/Other-Models#vgg16-hybrid1365-by-mit)
+
+* [](https://github.com/ProGamerGov/neural-style-pt/wiki/Other-Models#pascal-voc-fcn-32s-by-university-of-california-berkeley)
+
+* [](https://github.com/ProGamerGov/neural-style-pt/wiki/Other-Models#pascal-voc-nyud-fcn-32s-color-by-university-of-california-berkeley)
+
+* [](https://github.com/ProGamerGov/neural-style-pt/wiki/Other-Models#vgg-16-channel-pruning-from-channel-pruning-for-accelerating-very-deep-neural-networks-iccv17)
+
 ---
 
 ### **VGG-19** by **VGG team**
