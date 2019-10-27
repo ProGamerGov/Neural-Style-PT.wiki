@@ -337,10 +337,12 @@ usage: neural_style.py [-h] [-style_image STYLE_IMAGE]
 neural_style.py: error: unrecognized arguments:
 ```
 
-**Cause:** You likely misspelled a parameter name. 
+**Cause:** You likely misspelled a parameter name.
 
-**Solution:** Double check the spelling of each parameter in your set of commands, and make sure everything is spelt correctly.
+**Solution:** Double check the spelling of each parameter in your set of commands, and make sure everything is spelt correctly. 
 
+**Cause:** You gave inputs to a parameter that doesn't take any inputs (like `-cudnn_autotune`, `-normalize_weights`, and `-disable_check`).
 
+**Solution:** Remove any inputs that you put after the parameter in your list of commands. 
 
 ---
