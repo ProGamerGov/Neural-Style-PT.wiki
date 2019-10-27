@@ -203,6 +203,8 @@ AttributeError: 'int' object has no attribute 'backward'
 
 **Solution:** If you were using the nin_imagenet.pth (NIN) model, you either forgot to specify the layers to use with `-content_layers` `-style_layers`, or you used invalid layers. NIN has different layer names than the VGG models.  
 
+Acceptable NIN layers are: `relu0, relu1, relu2, relu3, relu5, relu6, relu7, relu8, relu9, relu10, relu11, relu12`
+
 ---
 
 ### Driver Errors:
