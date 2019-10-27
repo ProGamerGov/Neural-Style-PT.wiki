@@ -47,7 +47,7 @@ To use the newly installed models you'll have to call them with the `-model_file
 
 The standard `VGG_ILSVRC_19_layers` caffemodel from the original neural style converted to PyTorch, this one is installed with the included model download script. 
 
-Model file: vgg19-d01eb7cb.pth
+Model file: `vgg19-d01eb7cb.pth`
 
 Usable layers: relu1_1, relu1_2, relu2_1, relu2_2, relu3_1, relu3_2, relu3_3, relu3_4, relu4_1, relu4_2, relu4_3, relu4_4, relu5_1, relu5_2, relu5_3, relu5_4
 
@@ -61,7 +61,7 @@ Basic command:
 
 The standard `VGG_ILSVRC_16_layers` caffemodel from the original neural style converted to PyTorch, this one is installed with the included model download script.
 
-Model file: vgg16-00b39a1b.pth
+Model file: `vgg16-00b39a1b.pth`
 
 Usable layers: relu1_1, relu1_2, relu2_1, relu2_2, relu3_1, relu3_2, relu3_3, relu4_1, relu4_2, relu4_3, relu5_1, relu5_2, relu5_3
 
@@ -75,7 +75,7 @@ Basic command:
 
 The standard `nin_imagenet_conv` NIN caffemodel from the original neural style converted to PyTorch, this one is installed with the included model download script.
 
-Model file: nin_imagenet.pth
+Model file: `nin_imagenet.pth`
 
 Usable layers: relu0, relu1, relu2, relu3, relu5, relu6, relu7, relu8, relu9, relu10, relu11, relu12
 
@@ -92,7 +92,7 @@ Source: https://github.com/ProGamerGov/pytorch-nin, https://gist.github.com/mave
 
 Similar to VGG-ILSVRC-16, but tends to create more smooth/clean results. Same resource usage as VGG-16. Released in 2016.
 
-Model file: VGG16_SOD_finetune.pth 
+Model file: `VGG16_SOD_finetune.pth` 
 
 Usable layers: relu1_1, relu1_2, relu2_1, relu2_2, relu3_1, relu3_2, relu3_3, relu4_1, relu4_2, relu4_3, relu5_1, relu5_2, relu5_3
 
@@ -111,7 +111,7 @@ A VGG-16 model trained on a stylized version of the standard ImageNet dataset. T
 
 * Please note that the `VGG16-Stylized-ImageNet` model requires around a power of 2 increase to both content and style weights in order to achieve good results. 
 
-Model file: VGG16-Stylized-ImageNet.pth
+Model file: `VGG16-Stylized-ImageNet.pth`
 
 Usable layers: relu1_1, relu1_2, relu2_1, relu2_2, relu3_1, relu3_2, relu3_3, relu4_1, relu4_2, relu4_3, relu5_1, relu5_2, relu5_3
 
@@ -127,7 +127,7 @@ Source: https://github.com/rgeirhos/texture-vs-shape, https://github.com/rgeirho
 
 Made for the Places365-Challenge which includes the Places2 Challenge 2016, the ILSVRC and the COCO joint workshop at ECCV 2016. Places365 is the successor to the Places205 model. 
 
-Model file: vgg16_places365.pth
+Model file: `vgg16_places365.pth`
 
 Usable layers: relu1_1, relu1_2, relu2_1, relu2_2, relu3_1, relu3_2, relu3_3, relu4_1, relu4_2, relu4_3, relu5_1, relu5_2, relu5_3
 
@@ -145,7 +145,7 @@ Source: https://github.com/CSAILVision/places365
 
 Made for the Places365-Challenge which includes the Places2 Challenge 2016, the ILSVRC and the COCO joint workshop at ECCV 2016. Places365 is the successor to the Places205 model. 
 
-Model file: vgg16_hybrid1365.pth
+Model file: `vgg16_hybrid1365.pth`
 
 Usable layers: relu1_1, relu1_2, relu2_1, relu2_2, relu3_1, relu3_2, relu3_3, relu4_1, relu4_2, relu4_3, relu5_1, relu5_2, relu5_3
 
@@ -163,7 +163,7 @@ Source: https://github.com/CSAILVision/places365
 ### **PASCAL VOC FCN-32s** by **University of California, Berkeley**
 
 
-Model file: fcn32s-heavy-pascal.pth
+Model file: `fcn32s-heavy-pascal.pth`
 
 Usable layers: relu1_1, relu1_2, relu2_1, relu2_2, relu3_1, relu3_2, relu3_3, relu4_1, relu4_2, relu4_3, relu5_1, relu5_2, relu5_3
 
@@ -179,7 +179,7 @@ Source: https://github.com/shelhamer/fcn.berkeleyvision.org
 ### **PASCAL VOC NYUD FCN-32s Color Heavy** by **University of California, Berkeley**
 
 
-Model file: nyud-fcn32s-color-heavy.pth
+Model file: `nyud-fcn32s-color-heavy.pth`
 
 Usable layers: relu1_1, relu1_2, relu2_1, relu2_2, relu3_1, relu3_2, relu3_3, relu4_1, relu4_2, relu4_3, relu5_1, relu5_2, relu5_3
 
@@ -197,7 +197,7 @@ Source: https://github.com/shelhamer/fcn.berkeleyvision.org
 
 A pruned version of the standard VGG-16 model. Uses less memory, and is a middle ground between NIN and VGG-16 in terms of quality and memory usage.
 
-Model file: channel_pruning.pth 
+Model file: `channel_pruning.pth` 
 
 Usable layers: relu1_1, relu1_2, relu2_1, relu2_2, relu3_1, relu3_2, relu3_3, relu4_1, relu4_2, relu4_3, relu5_1, relu5_2, relu5_3
 
