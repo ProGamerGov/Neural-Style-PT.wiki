@@ -18,4 +18,21 @@ The `channel_pruning` model comes from here: https://github.com/yihui-he/channel
 
 The `VGG16-Stylized-ImageNet` model comes from: https://github.com/rgeirhos/texture-vs-shape, https://github.com/rgeirhos/Stylized-ImageNet
 
+
+---
+
+**VGG-19** by **VGG team**
+
+The standard caffemodel from the original neural style, this one is installed with the included model download script. Creates good results without tweaking, but uses a high amount of resources even with smaller images.
+
+Model file: vgg19-d01eb7cb.pth
+
+Usable Layers: relu1_1, relu1_2, relu2_1, relu2_2, relu3_1, relu3_2, relu3_3, relu3_4, relu4_1, relu4_2, relu4_3, relu4_4, relu5_1, relu5_2, relu5_3, relu5_4
+
+Basic command:
+
+    python3 neural_style.py -style_image [image1] -content_image [image2] -output_image [outimage] -model_file models/vgg19-d01eb7cb.pth -content_layers relu1_1,relu2_1,relu3_1,relu4_1,relu5_1 -style_layers relu1_1,relu2_1,relu3_1,relu4_1,relu5_1
+
+Source:
+
 ---
