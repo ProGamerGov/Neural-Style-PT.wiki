@@ -73,7 +73,7 @@ Basic command:
 
 ### **NIN**
 
-The standard NIN caffemodel from the original neural style converted to PyTorch, this one is installed with the included model download script.
+The standard `nin_imagenet_conv` NIN caffemodel from the original neural style converted to PyTorch, this one is installed with the included model download script.
 
 Model file: nin_imagenet.pth
 
