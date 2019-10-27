@@ -34,7 +34,7 @@ Basic command:
 
 ---
 
-**VGG-16** by **VGG team**
+### **VGG-16** by **VGG team**
 
 The standard VGG-16 caffemodel from the original neural style converted to PyTorch, this one is installed with the included model download script.
 
@@ -48,7 +48,7 @@ Basic command:
 
 ---
 
-**NIN**
+### **NIN**
 
 The standard NIN caffemodel from the original neural style converted to PyTorch, this one is installed with the included model download script.
 
@@ -65,7 +65,7 @@ Source: https://github.com/ProGamerGov/pytorch-nin
 ---
 
 
-**CNN Object Proposal Models for Salient Object Detection** by **VGG16_SOD_finetune team**
+### **CNN Object Proposal Models for Salient Object Detection** by **VGG16_SOD_finetune team**
 
 Similar to VGG-ILSVRC-16, but tends to create more smooth/clean results. Same resource usage as VGG-16. Released in 2016.
 
@@ -82,7 +82,7 @@ Source: https://www.cs.bu.edu/groups/ivc/Subitizing/model/VGG16/
 
 ---
 
-**VGG16-Stylized-ImageNet** from **ImageNet-trained CNNs are biased towards texture; increasing shape bias improves accuracy and robustness**
+### **VGG16-Stylized-ImageNet** from **ImageNet-trained CNNs are biased towards texture; increasing shape bias improves accuracy and robustness**
 
 A VGG-16 model trained on a stylized version of the standard ImageNet dataset.
 
@@ -100,7 +100,7 @@ Source: https://github.com/rgeirhos/texture-vs-shape, https://github.com/rgeirho
 
 ---
 
-**VGG-16 Places365** by **MIT**
+### **VGG-16 Places365** by **MIT**
 
 Made for the Places365-Challenge which includes the Places2 Challenge 2016, the ILSVRC and the COCO joint workshop at ECCV 2016. Places365 is the successor to the Places205 model. 
 
@@ -118,7 +118,7 @@ Source: https://github.com/CSAILVision/places365
 ---
 
 
-**VGG16 Hybrid1365** by **MIT**
+### **VGG16 Hybrid1365** by **MIT**
 
 Made for the Places365-Challenge which includes the Places2 Challenge 2016, the ILSVRC and the COCO joint workshop at ECCV 2016. Places365 is the successor to the Places205 model. 
 
@@ -137,7 +137,7 @@ Source: https://github.com/CSAILVision/places365
 ---
 
 
-**PASCAL VOC FCN-32s** by **University of California, Berkeley**
+### **PASCAL VOC FCN-32s** by **University of California, Berkeley**
 
 
 Model file: fcn32s-heavy-pascal.pth
@@ -153,7 +153,7 @@ Source: https://github.com/shelhamer/fcn.berkeleyvision.org
 
 ---
 
-**PASCAL VOC NYUD FCN-32s Color** by **University of California, Berkeley**
+### **PASCAL VOC NYUD FCN-32s Color** by **University of California, Berkeley**
 
 
 Model file: nyud-fcn32s-color-heavy.pth
@@ -170,7 +170,7 @@ Source: https://github.com/shelhamer/fcn.berkeleyvision.org
 ---
 
 
-**VGG-16 channel pruning** from **Channel Pruning for Accelerating Very Deep Neural Networks (ICCV'17)**
+### **VGG-16 channel pruning** from **Channel Pruning for Accelerating Very Deep Neural Networks (ICCV'17)**
 
 A pruned version of the standard VGG-16 model. Uses less memory, and is a middle ground between NIN and VGG-16 in terms of quality. 
 
