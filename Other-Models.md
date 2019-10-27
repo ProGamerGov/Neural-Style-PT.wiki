@@ -22,7 +22,7 @@ To use the newly installed models you'll have to call them using the parameters 
 
 **VGG-19** by **VGG team**
 
-The standard caffemodel from the original neural style converted to PyTorch, this one is installed with the included model download script. Creates good results without tweaking, but uses a high amount of resources even with smaller images.
+The standard caffemodel from the original neural style converted to PyTorch, this one is installed with the included model download script.
 
 Model file: vgg19-d01eb7cb.pth
 
@@ -31,8 +31,6 @@ Usable Layers: relu1_1, relu1_2, relu2_1, relu2_2, relu3_1, relu3_2, relu3_3, re
 Basic command:
 
     python3 neural_style.py -style_image [image1] -content_image [image2] -output_image [outimage] -model_file models/vgg19-d01eb7cb.pth -content_layers relu1_1,relu2_1,relu3_1,relu4_1,relu5_1 -style_layers relu1_1,relu2_1,relu3_1,relu4_1,relu5_1
-
-Source:
 
 ---
 
@@ -48,8 +46,6 @@ Basic command:
 
     python3 neural_style.py -style_image [image1] -content_image [image2] -output_image [outimage] -model_file models/vgg16-00b39a1b.pth -content_layers relu1_1,relu2_1,relu3_1,relu4_1,relu5_1 -style_layers relu1_1,relu2_1,relu3_1,relu4_1,relu5_1
 
-Source:
-
 ---
 
 **NIN**
@@ -63,6 +59,8 @@ Usable layers: relu0, relu1, relu2, relu3, relu5, relu6, relu7, relu8, relu9, re
 Basic command:
 
     python3 neural_style.lua -style_image [image1] -content_image [image2] -output_image [outimage] -model_file models/nin_imagenet.pth -content_layers relu0,relu3,relu7,relu12 -style_layers relu0,relu3,relu7,relu12
+
+Source: https://github.com/ProGamerGov/pytorch-nin
 
 ---
 
