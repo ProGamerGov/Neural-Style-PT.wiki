@@ -19,31 +19,33 @@ Currently, the following models are officially supported by neural-style-pt in a
 To use the newly installed models you'll have to call them with the `-model_file` parameter using: `-model_file models/[modelname]`. You may have to use different layers with `-content_layers` and `-style_layers`, depending on the model.
 
 
-* [](https://github.com/ProGamerGov/neural-style-pt/wiki/Other-Models#vgg-19-by-vgg-team)
+### Available Models
 
-* [](https://github.com/ProGamerGov/neural-style-pt/wiki/Other-Models#vgg-16-by-vgg-team)
+* [VGG-19 ILSVRC](https://github.com/ProGamerGov/neural-style-pt/wiki/Other-Models#vgg-19-by-vgg-team)
 
-* [](https://github.com/ProGamerGov/neural-style-pt/wiki/Other-Models#nin)
+* [VGG-16 ILSVRC](https://github.com/ProGamerGov/neural-style-pt/wiki/Other-Models#vgg-16-by-vgg-team)
 
-* [](https://github.com/ProGamerGov/neural-style-pt/wiki/Other-Models#cnn-object-proposal-models-for-salient-object-detection-by-vgg16_sod_finetune-team)
+* [NIN](https://github.com/ProGamerGov/neural-style-pt/wiki/Other-Models#nin)
 
-* [](https://github.com/ProGamerGov/neural-style-pt/wiki/Other-Models#vgg16-stylized-imagenet-from-imagenet-trained-cnns-are-biased-towards-texture-increasing-shape-bias-improves-accuracy-and-robustness)
+* [VGG-16 SOD Finetune](https://github.com/ProGamerGov/neural-style-pt/wiki/Other-Models#cnn-object-proposal-models-for-salient-object-detection-by-vgg16_sod_finetune-team)
 
-* [](https://github.com/ProGamerGov/neural-style-pt/wiki/Other-Models#vgg-16-places365-by-mit)
+* [VGG16-Stylized-ImageNet](https://github.com/ProGamerGov/neural-style-pt/wiki/Other-Models#vgg16-stylized-imagenet-from-imagenet-trained-cnns-are-biased-towards-texture-increasing-shape-bias-improves-accuracy-and-robustness)
 
-* [](https://github.com/ProGamerGov/neural-style-pt/wiki/Other-Models#vgg16-hybrid1365-by-mit)
+* [VGG-16 Places365](https://github.com/ProGamerGov/neural-style-pt/wiki/Other-Models#vgg-16-places365-by-mit)
 
-* [](https://github.com/ProGamerGov/neural-style-pt/wiki/Other-Models#pascal-voc-fcn-32s-by-university-of-california-berkeley)
+* [VGG-16 Hybrid1365](https://github.com/ProGamerGov/neural-style-pt/wiki/Other-Models#vgg16-hybrid1365-by-mit)
 
-* [](https://github.com/ProGamerGov/neural-style-pt/wiki/Other-Models#pascal-voc-nyud-fcn-32s-color-by-university-of-california-berkeley)
+* [PASCAL VOC FCN-32s Heavy](https://github.com/ProGamerGov/neural-style-pt/wiki/Other-Models#pascal-voc-fcn-32s-by-university-of-california-berkeley)
 
-* [](https://github.com/ProGamerGov/neural-style-pt/wiki/Other-Models#vgg-16-channel-pruning-from-channel-pruning-for-accelerating-very-deep-neural-networks-iccv17)
+* [PASCAL VOC NYUD FCN-32s Color](https://github.com/ProGamerGov/neural-style-pt/wiki/Other-Models#pascal-voc-nyud-fcn-32s-color-by-university-of-california-berkeley)
+
+* [Channel Prunning](https://github.com/ProGamerGov/neural-style-pt/wiki/Other-Models#vgg-16-channel-pruning-from-channel-pruning-for-accelerating-very-deep-neural-networks-iccv17)
 
 ---
 
 ### **VGG-19** by **VGG team**
 
-The standard caffemodel from the original neural style converted to PyTorch, this one is installed with the included model download script.
+The standard `VGG_ILSVRC_19_layers` caffemodel from the original neural style converted to PyTorch, this one is installed with the included model download script. 
 
 Model file: vgg19-d01eb7cb.pth
 
@@ -57,7 +59,7 @@ Basic command:
 
 ### **VGG-16** by **VGG team**
 
-The standard VGG-16 caffemodel from the original neural style converted to PyTorch, this one is installed with the included model download script.
+The standard `VGG_ILSVRC_16_layers` caffemodel from the original neural style converted to PyTorch, this one is installed with the included model download script.
 
 Model file: vgg16-00b39a1b.pth
 
