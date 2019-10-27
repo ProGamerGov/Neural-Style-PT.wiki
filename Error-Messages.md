@@ -315,6 +315,29 @@ http://www.nvidia.com/Download/index.aspx
 ---
 
 ```
+usage: neural-style [-h] [-style_image STYLE_IMAGE]
+                    [-style_blend_weights STYLE_BLEND_WEIGHTS]
+                    [-content_image CONTENT_IMAGE] [-image_size IMAGE_SIZE]
+                    [-gpu GPU] [-content_weight CONTENT_WEIGHT]
+                    [-style_weight STYLE_WEIGHT] [-normalize_weights]
+                    [-tv_weight TV_WEIGHT] [-num_iterations NUM_ITERATIONS]
+                    [-init {random,image}] [-init_image INIT_IMAGE]
+                    [-optimizer {lbfgs,adam}] [-learning_rate LEARNING_RATE]
+                    [-lbfgs_num_correction LBFGS_NUM_CORRECTION]
+                    [-print_iter PRINT_ITER] [-save_iter SAVE_ITER]
+                    [-output_image OUTPUT_IMAGE] [-style_scale STYLE_SCALE]
+                    [-original_colors {0,1}] [-pooling {avg,max}]
+                    [-model_file MODEL_FILE] [-disable_check]
+                    [-backend {nn,cudnn,mkl,openmp,mkldnn,mkl,cudnn,cudnn,mkl}]
+                    [-cudnn_autotune] [-seed SEED]
+                    [-content_layers CONTENT_LAYERS]
+                    [-style_layers STYLE_LAYERS]
+                    [-multidevice_strategy MULTIDEVICE_STRATEGY]
+                    [-download_models [DOWNLOAD_MODELS]]
+neural-style: error: unrecognized arguments:
+```
+
+```
 usage: neural_style.py [-h] [-style_image STYLE_IMAGE]
                        [-style_blend_weights STYLE_BLEND_WEIGHTS]
                        [-content_image CONTENT_IMAGE] [-image_size IMAGE_SIZE]
