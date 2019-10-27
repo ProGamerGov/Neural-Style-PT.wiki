@@ -1,23 +1,20 @@
 ---
 
-Currently, the following models are supported in addition to the default models: `VGG16_SOD_finetune`, `fcn32s-heavy-pascal`, `nyud-fcn32s-color-heavy`, `channel_pruning`, `vgg16_places365`, `vgg16_hybrid1365`, `VGG16-Stylized-ImageNet`. 
 
-You can download any of these models that I have converted from Caffe to PyTorch here: https://drive.google.com/open?id=1OGKfoIehp2MiJL2Iq_8VMTy76L6waGC8
 
-* Please note that the `VGG16-Stylized-ImageNet` model requires around a power of 2 increase to both content and style weights in order to achieve good results. 
+### Installing new models
 
----
+All of the models listed below are available for download here: https://drive.google.com/open?id=1OGKfoIehp2MiJL2Iq_8VMTy76L6waGC8
 
-The `fcn32s-heavy-pascal` and `nyud-fcn32s-color-heavy` models come from here: https://github.com/shelhamer/fcn.berkeleyvision.org
+After downloading the models, it is recommended that you place them into your model directory for ease of use.
 
-The `vgg16_places365` and `vgg16_hybrid1365` models come from here: https://github.com/CSAILVision/places365 
 
-The `VGG16_SOD_finetune` model comes from here: https://www.cs.bu.edu/groups/ivc/Subitizing/model/VGG16/
+Currently, the following models are officially supported by neural-style-pt in addition to the default models: `VGG16_SOD_finetune`, `fcn32s-heavy-pascal`, `nyud-fcn32s-color-heavy`, `channel_pruning`, `vgg16_places365`, `vgg16_hybrid1365`, `VGG16-Stylized-ImageNet`. 
 
-The `channel_pruning` model comes from here: https://github.com/yihui-he/channel-pruning/
 
-The `VGG16-Stylized-ImageNet` model comes from: https://github.com/rgeirhos/texture-vs-shape, https://github.com/rgeirhos/Stylized-ImageNet
+### Basic usage
 
+To use the newly installed models you'll have to call them using the parameters `-model_file models/[modelname]`. You may have to use different layers with `-content_layers` and `-style_layers`, depending on the model.
 
 ---
 
@@ -81,13 +78,15 @@ Basic command:
     python3 neural_style.py -style_image [image1] -content_image [image2] -output_image [outimage] -model_file models/VGG16_SOD_finetune.pth -content_layers relu1_1,relu2_1,relu3_1,relu4_1,relu5_1 -style_layers relu1_1,relu2_1,relu3_1,relu4_1,relu5_1
 
 
-Source: 
+Source: https://www.cs.bu.edu/groups/ivc/Subitizing/model/VGG16/
 
 ---
 
 **VGG16-Stylized-ImageNet** from **ImageNet-trained CNNs are biased towards texture; increasing shape bias improves accuracy and robustness**
 
 A VGG-16 model trained on a stylized version of the standard ImageNet dataset.
+
+* Please note that the `VGG16-Stylized-ImageNet` model requires around a power of 2 increase to both content and style weights in order to achieve good results. 
 
 Model file: VGG16-Stylized-ImageNet.pth
 
