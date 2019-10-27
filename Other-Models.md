@@ -26,7 +26,7 @@ The standard caffemodel from the original neural style converted to PyTorch, thi
 
 Model file: vgg19-d01eb7cb.pth
 
-Usable Layers: relu1_1, relu1_2, relu2_1, relu2_2, relu3_1, relu3_2, relu3_3, relu3_4, relu4_1, relu4_2, relu4_3, relu4_4, relu5_1, relu5_2, relu5_3, relu5_4
+Usable layers: relu1_1, relu1_2, relu2_1, relu2_2, relu3_1, relu3_2, relu3_3, relu3_4, relu4_1, relu4_2, relu4_3, relu4_4, relu5_1, relu5_2, relu5_3, relu5_4
 
 Basic command:
 
@@ -40,7 +40,7 @@ The standard VGG-16 caffemodel from the original neural style converted to PyTor
 
 Model file: vgg16-00b39a1b.pth
 
-Usable Layers: relu1_1, relu1_2, relu2_1, relu2_2, relu3_1, relu3_2, relu3_3, relu4_1, relu4_2, relu4_3, relu5_1, relu5_2, relu5_3
+Usable layers: relu1_1, relu1_2, relu2_1, relu2_2, relu3_1, relu3_2, relu3_3, relu4_1, relu4_2, relu4_3, relu5_1, relu5_2, relu5_3
 
 Basic command:
 
@@ -90,7 +90,7 @@ A VGG-16 model trained on a stylized version of the standard ImageNet dataset.
 
 Model file: VGG16-Stylized-ImageNet.pth
 
-Usable Layers: relu1_1, relu1_2, relu2_1, relu2_2, relu3_1, relu3_2, relu3_3, relu4_1, relu4_2, relu4_3, relu5_1, relu5_2, relu5_3
+Usable layers: relu1_1, relu1_2, relu2_1, relu2_2, relu3_1, relu3_2, relu3_3, relu4_1, relu4_2, relu4_3, relu5_1, relu5_2, relu5_3
 
 Basic command:
 
