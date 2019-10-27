@@ -176,7 +176,7 @@ Source: https://github.com/shelhamer/fcn.berkeleyvision.org
 
 ---
 
-### **PASCAL VOC NYUD FCN-32s Color** by **University of California, Berkeley**
+### **PASCAL VOC NYUD FCN-32s Color Heavy** by **University of California, Berkeley**
 
 
 Model file: nyud-fcn32s-color-heavy.pth
