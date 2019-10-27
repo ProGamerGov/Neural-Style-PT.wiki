@@ -1,6 +1,6 @@
 ---
 
-## Other Models ##
+## Alternative Neural Models ##
 
 While neural-style-pt comes with 3 default models already, you may wish to use other neural network models. [Neural style transfer](https://en.wikipedia.org/wiki/Neural_Style_Transfer) makes use of pre-trained [convolutional neural network](https://en.wikipedia.org/wiki/Convolutional_neural_network) models to recreate the content image in the style of one or more style images. Models can be trained on different datasets, and already trained models can be "fine-tuned" with a new dataset while preserving it's existing knowledge.
 
