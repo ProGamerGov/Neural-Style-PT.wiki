@@ -83,7 +83,7 @@ Basic command:
 
     python3 neural_style.lua -style_image [image1] -content_image [image2] -output_image [outimage] -model_file models/nin_imagenet.pth -content_layers relu0,relu3,relu7,relu12 -style_layers relu0,relu3,relu7,relu12
 
-Source: https://github.com/ProGamerGov/pytorch-nin
+Source: https://github.com/ProGamerGov/pytorch-nin, https://gist.github.com/mavenlin/d802a5849de39225bcc6
 
 ---
 
