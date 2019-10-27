@@ -1,6 +1,8 @@
 ---
 
+## Other Models ##
 
+While neural-style-pt comes with 3 default models already, you may wish to use other neural network models. [Neural style transfer](https://en.wikipedia.org/wiki/Neural_Style_Transfer) makes use of pre-trained [convolutional neural network](https://en.wikipedia.org/wiki/Convolutional_neural_network) models to recreate the content image in the style of one or more style images. Models can be trained on different datasets, and already trained models can be "fine-tuned" with a new dataset while preserving it's existing knowledge.
 
 ### Installing new models
 
@@ -9,7 +11,7 @@ All of the models listed below are available for download here: https://drive.go
 After downloading the models, it is recommended that you place them into your model directory for ease of use.
 
 
-Currently, the following models are officially supported by neural-style-pt in addition to the default models: `VGG16_SOD_finetune`, `fcn32s-heavy-pascal`, `nyud-fcn32s-color-heavy`, `channel_pruning`, `vgg16_places365`, `vgg16_hybrid1365`, `VGG16-Stylized-ImageNet`. 
+Currently, the following models are officially supported by neural-style-pt in addition to the default models: `VGG16_SOD_finetune`, `fcn32s-heavy-pascal`, `nyud-fcn32s-color-heavy`, `channel_pruning`, `vgg16_places365`, `vgg16_hybrid1365`, `VGG16-Stylized-ImageNet`. See below for more in depth information on each model.
 
 
 ### Basic usage
