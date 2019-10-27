@@ -313,3 +313,34 @@ http://www.nvidia.com/Download/index.aspx
 **Solution:** Install the latest NVIDIA drivers. 
 
 ---
+
+```
+usage: neural_style.py [-h] [-style_image STYLE_IMAGE]
+                       [-style_blend_weights STYLE_BLEND_WEIGHTS]
+                       [-content_image CONTENT_IMAGE] [-image_size IMAGE_SIZE]
+                       [-gpu GPU] [-content_weight CONTENT_WEIGHT]
+                       [-style_weight STYLE_WEIGHT] [-normalize_weights]
+                       [-tv_weight TV_WEIGHT] [-num_iterations NUM_ITERATIONS]
+                       [-init {random,image}] [-init_image INIT_IMAGE]
+                       [-optimizer {lbfgs,adam}]
+                       [-learning_rate LEARNING_RATE]
+                       [-lbfgs_num_correction LBFGS_NUM_CORRECTION]
+                       [-print_iter PRINT_ITER] [-save_iter SAVE_ITER]
+                       [-output_image OUTPUT_IMAGE] [-style_scale STYLE_SCALE]
+                       [-original_colors {0,1}] [-pooling {avg,max}]
+                       [-model_file MODEL_FILE] [-disable_check]
+                       [-backend {nn,cudnn,mkl,mkldnn,openmp,mkl,cudnn,cudnn,mkl}]
+                       [-cudnn_autotune] [-seed SEED]
+                       [-content_layers CONTENT_LAYERS]
+                       [-style_layers STYLE_LAYERS]
+                       [-multidevice_strategy MULTIDEVICE_STRATEGY]
+neural_style.py: error: unrecognized arguments:
+```
+
+**Cause:** You likely misspelled a parameter name. 
+
+**Solution:** Double check the spelling of each parameter in your set of commands, and make sure everything is spelt correctly.
+
+
+
+---
