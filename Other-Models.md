@@ -37,7 +37,7 @@ To use the newly installed models you'll have to call them with the `-model_file
 
 * [PASCAL VOC FCN-32s Heavy](https://github.com/ProGamerGov/neural-style-pt/wiki/Other-Models#pascal-voc-fcn-32s-by-university-of-california-berkeley)
 
-* [PASCAL VOC NYUD FCN-32s Color](https://github.com/ProGamerGov/neural-style-pt/wiki/Other-Models#pascal-voc-nyud-fcn-32s-color-by-university-of-california-berkeley)
+* [PASCAL VOC NYUD FCN-32s Color Heavy](https://github.com/ProGamerGov/neural-style-pt/wiki/Other-Models#pascal-voc-nyud-fcn-32s-color-heavy-by-university-of-california-berkeley)
 
 * [Channel Prunning](https://github.com/ProGamerGov/neural-style-pt/wiki/Other-Models#vgg-16-channel-pruning-from-channel-pruning-for-accelerating-very-deep-neural-networks-iccv17)
 
