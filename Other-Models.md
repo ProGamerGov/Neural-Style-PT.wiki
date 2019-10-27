@@ -195,7 +195,7 @@ Source: https://github.com/shelhamer/fcn.berkeleyvision.org
 
 ### **VGG-16 channel pruning** from **Channel Pruning for Accelerating Very Deep Neural Networks (ICCV'17)**
 
-A pruned version of the standard VGG-16 model. Uses less memory, and is a middle ground between NIN and VGG-16 in terms of quality. 
+A pruned version of the standard VGG-16 model. Uses less memory, and is a middle ground between NIN and VGG-16 in terms of quality and memory usage.
 
 Model file: channel_pruning.pth 
 
