@@ -16,7 +16,7 @@ Currently, the following models are officially supported by neural-style-pt in a
 
 ### Basic usage
 
-To use the newly installed models you'll have to call them using the parameters `-model_file models/[modelname]`. You may have to use different layers with `-content_layers` and `-style_layers`, depending on the model.
+To use the newly installed models you'll have to call them with the `-model_file` parameter using: `-model_file models/[modelname]`. You may have to use different layers with `-content_layers` and `-style_layers`, depending on the model.
 
 ---
 
