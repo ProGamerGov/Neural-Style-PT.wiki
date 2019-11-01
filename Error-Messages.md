@@ -375,11 +375,26 @@ neural_style.py: error: unrecognized arguments:
 ### GPU Device IDs Don't Match With `nvidia-smi`
 
 
-https://stackoverflow.com/questions/13781738/how-does-cuda-assign-device-ids-to-gpus
+More information about how CUDA picks GPU IDs: https://stackoverflow.com/questions/13781738/how-does-cuda-assign-device-ids-to-gpus
 
+You can use `CUDA_DEVICE_ORDER=PCI_BUS_ID` to fix the GPU order, if it's a problem.
+
+Example:
 
 ```
-CUDA_DEVICE_ORDER=PCI_BUS_ID CUDA_VISIBLE_DEVICES=3
+CUDA_DEVICE_ORDER=PCI_BUS_ID python3 neural_style.py
+```
+
+You can control what GPUs are visible to PyTorch with `CUDA_VISIBLE_DEVICES`:
+
+```
+CUDA_VISIBLE_DEVICES=3 python3 neural_style.py
+```
+
+And both can be used simaltenously:
+
+```
+CUDA_DEVICE_ORDER=PCI_BUS_ID CUDA_VISIBLE_DEVICES=3 python3 neural_style.py
 ```
 
 ---
