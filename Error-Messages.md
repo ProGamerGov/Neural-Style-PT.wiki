@@ -316,6 +316,8 @@ http://www.nvidia.com/Download/index.aspx
 
 ---
 
+### Parameter Mistakes:
+
 ```
 usage: neural-style [-h] [-style_image STYLE_IMAGE]
                     [-style_blend_weights STYLE_BLEND_WEIGHTS]
@@ -372,7 +374,7 @@ neural_style.py: error: unrecognized arguments:
 
 ---
 
-### GPU Device IDs Don't Match With `nvidia-smi`
+### GPU Device IDs Don't Match With `nvidia-smi`:
 
 
 More information about how CUDA picks GPU IDs: https://stackoverflow.com/questions/13781738/how-does-cuda-assign-device-ids-to-gpus
@@ -391,7 +393,7 @@ You can control what GPUs are visible to PyTorch with `CUDA_VISIBLE_DEVICES`:
 CUDA_VISIBLE_DEVICES=3 python3 neural_style.py
 ```
 
-And both can be used simaltenously:
+And both can be used simultaneously if you wish:
 
 ```
 CUDA_DEVICE_ORDER=PCI_BUS_ID CUDA_VISIBLE_DEVICES=3 python3 neural_style.py
