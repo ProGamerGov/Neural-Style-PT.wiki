@@ -372,7 +372,7 @@ neural_style.py: error: unrecognized arguments:
 
 ---
 
-##GPU Device IDs Don't Match With nvidia-smi
+### GPU Device IDs Don't Match With `nvidia-smi`
 
 
 https://stackoverflow.com/questions/13781738/how-does-cuda-assign-device-ids-to-gpus
