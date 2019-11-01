@@ -2,7 +2,7 @@ Welcome to the neural-style-pt wiki!
 
 * [Alternative Neural Models](https://github.com/ProGamerGov/neural-style-pt/wiki/Other-Models)
 
-* [Common Error Messages](https://github.com/ProGamerGov/neural-style-pt/wiki/Error-Messages)
+* [Error Messages, Issues, And Solutions](https://github.com/ProGamerGov/neural-style-pt/wiki/Error-Messages)
 
 * [Image Formats Supported By neural-style-pt](https://github.com/ProGamerGov/neural-style-pt/wiki/Supported-Image-Formats)
 
