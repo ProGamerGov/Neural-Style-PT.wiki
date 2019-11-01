@@ -371,3 +371,15 @@ neural_style.py: error: unrecognized arguments:
 **Solution:** Remove any inputs that you put after the parameter in your list of commands. 
 
 ---
+
+##GPU Device IDs Don't Match With nvidia-smi
+
+
+https://stackoverflow.com/questions/13781738/how-does-cuda-assign-device-ids-to-gpus
+
+
+```
+CUDA_DEVICE_ORDER=PCI_BUS_ID CUDA_VISIBLE_DEVICES=3
+```
+
+---
