@@ -5,6 +5,14 @@ These are scripts which can be used to enhance neural-style-pt's capabilities.
 
 ---
 
+[neural_style_time.py](https://gist.github.com/ProGamerGov/863a7128aaa27c2372b4e47d682870a9)
+
+- Allows for accurate timing of how long neural-style-pt takes to run. 
+
+- Elapsed time is printed every `-print_iter` times, and after the script has finished.
+
+---
+
 [neural_style_c.py](https://gist.github.com/ProGamerGov/e356bdcba4ceb9dbb08244f5191815ef)
 
 * Implements `-content_channels`, `-style_channels`, `-content_channel_mode`, `-style_channel_mode`, and `-specific_content_channels` parameters. The content and style channel parameters let you pick how many channels you are going to strengthen or weaken. The channel model parameters let you choose between weakening channels, and strengthening channels. The specific content channels parameter lets you select specific content channels by their id, for strengthening or weakening.
