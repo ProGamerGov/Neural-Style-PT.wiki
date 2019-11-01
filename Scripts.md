@@ -5,6 +5,14 @@ These are scripts which can be used to enhance neural-style-pt's capabilities.
 
 ---
 
+[neural_style_c.py](https://gist.github.com/ProGamerGov/e356bdcba4ceb9dbb08244f5191815ef)
+
+* Implements `-content_channels`, `-style_channels`, `-content_channel_mode`, `-style_channel_mode`, and `-specific_content_channels` parameters. The content and style channel parameters let you pick how many channels you are going to strengthen or weaken. The channel model parameters let you choose between weakening channels, and strengthening channels. The specific content channels parameter lets you select specific content channels by their id, for strengthening or weakening.
+
+* Implements the features of [`neural_bestchannels.lua`](https://gist.github.com/htoyryla/b7940d31d329ee6ffb67b3185f414b8e) and more. More info on this script can be found [here](https://github.com/jcjohnson/neural-style/wiki/Scripts).
+
+---
+
 [neural_style_labels.py](https://gist.github.com/ProGamerGov/8eb4cd6ba54e1c8273a754b665275bdd)
 
 * A modified version of neural_style.py that prints what it thinks the content image contains, and then what it thinks the image being stylized is. 
