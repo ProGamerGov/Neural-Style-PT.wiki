@@ -400,3 +400,14 @@ CUDA_DEVICE_ORDER=PCI_BUS_ID CUDA_VISIBLE_DEVICES=3 python3 neural_style.py
 ```
 
 ---
+
+
+```
+python: can't open file 'models/download_models.py': [Errno 2] No such file or directory
+```
+
+**Cause:** You aren't in the neural-style-pt directory. 
+
+**Solution:** Use the `cd` command to navigate to your neural-style-pt directory.
+
+---
