@@ -401,6 +401,7 @@ CUDA_DEVICE_ORDER=PCI_BUS_ID CUDA_VISIBLE_DEVICES=3 python3 neural_style.py
 
 ---
 
+### Model Download Script Doesn't Exist:
 
 ```
 python: can't open file 'models/download_models.py': [Errno 2] No such file or directory
