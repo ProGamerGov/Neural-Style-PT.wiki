@@ -5,6 +5,16 @@ These are scripts which can be used to enhance neural-style-pt's capabilities.
 
 ---
 
+[neural_style_deepdream.py](https://gist.github.com/ProGamerGov/a9f49e2a68d8d0bdb78e266c3ff20208)
+
+* Adds `-deepdream_layers`, `-deepdream_weight`, `-deepdream_channels`, `-deepdream_channel_mode` parameters. 
+
+- Unless `-deepdream_channels` is used, the entire chosen layer will be used for deepdream. 
+
+- `-deepdream_channel_mode` will attempt to automatically select the strongest channels of the first value given to `-deepdream_channels`, while ignoring the other values.
+
+---
+
 [neural_style_time.py](https://gist.github.com/ProGamerGov/863a7128aaa27c2372b4e47d682870a9)
 
 - Allows for accurate timing of how long neural-style-pt takes to run. 
