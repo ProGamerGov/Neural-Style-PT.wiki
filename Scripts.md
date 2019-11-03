@@ -13,6 +13,8 @@ These are scripts which can be used to enhance neural-style-pt's capabilities.
 
 - `-deepdream_channel_mode` will attempt to automatically select the strongest channels of the first value given to `-deepdream_channels`, while ignoring the other values.
 
+- Allows for simultaneous DeepDream and style transfer.
+
 ---
 
 [neural_style_time.py](https://gist.github.com/ProGamerGov/863a7128aaa27c2372b4e47d682870a9)
