@@ -2,13 +2,13 @@ Welcome to the neural-style-pt wiki!
 
 * [Alternative Neural Models](https://github.com/ProGamerGov/neural-style-pt/wiki/Other-Models)
 
+* [Scripts That Enhance neural-style-pt](https://github.com/ProGamerGov/neural-style-pt/wiki/Scripts)
+
 * [Error Messages, Issues, And Solutions](https://github.com/ProGamerGov/neural-style-pt/wiki/Error-Messages)
 
 * [Image Formats Supported By neural-style-pt](https://github.com/ProGamerGov/neural-style-pt/wiki/Supported-Image-Formats)
 
 * [AWS Setup Guide](https://github.com/ProGamerGov/neural-style-pt/wiki/AWS-Setup-Guide)
-
-* [Scripts That Enhance neural-style-pt](https://github.com/ProGamerGov/neural-style-pt/wiki/Scripts)
 
 * [Converting Caffemodels To PyTorch](https://github.com/ProGamerGov/neural-style-pt/wiki/Converting-Caffemodels-To-PyTorch)
 
