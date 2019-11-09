@@ -84,7 +84,7 @@ You can display an image in a code cell with the following code:
 
 ```
 from IPython.display import Image
-# Add any image from the list to inside the brackets after "Image", to display it
+# Add any available image to inside the brackets after "Image", to display it
 Image("out.png")
 ```
 
