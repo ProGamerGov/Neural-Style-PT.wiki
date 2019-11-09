@@ -65,4 +65,7 @@ GPU:
 
 To see what files exist on your Collab instance, click the arrow on the left side and select "Files". You can then choose to download, delete, or rename any of the files that you see.
 
+
+![](https://user-images.githubusercontent.com/10626398/68532857-50ed8d80-031a-11ea-8610-caee74c8fe88.png)
+
 ---
