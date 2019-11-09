@@ -4,6 +4,9 @@
 
 ---
 
+
+Google Colaboratory offers free access to a single 12GB NVIDIA Tesla K80 GPU for machine learning projects. There are some limitations however, and you can learn more about them here: https://research.google.com/colaboratory/faq.html
+
 ## Setup
 
 Go to: https://colab.research.google.com and select a new Python3 Notebook.
