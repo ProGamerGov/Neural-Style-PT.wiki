@@ -124,11 +124,11 @@ And zoomed in:
 
 The file browser: 
 
-![](https://user-images.githubusercontent.com/10626398/68533731-6667b500-0324-11ea-8bcc-2a29c2af2a34.png)
+![](https://user-images.githubusercontent.com/10626398/68533759-9dd66180-0324-11ea-82b8-0de6d4f00292.png)
 
 Running the code:
 
-![](https://user-images.githubusercontent.com/10626398/68533733-6a93d280-0324-11ea-9bf2-03e53d1c66d9.png)
+![](https://user-images.githubusercontent.com/10626398/68533760-9e6ef800-0324-11ea-940e-ba277c073508.png)
 
 ---
 
