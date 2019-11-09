@@ -8,6 +8,8 @@ Welcome to the neural-style-pt wiki!
 
 * [Image Formats Supported By neural-style-pt](https://github.com/ProGamerGov/neural-style-pt/wiki/Supported-Image-Formats)
 
+* [Google Collab Setup Guide](https://github.com/ProGamerGov/neural-style-pt/wiki/Google-Collab-Setup-Guide)
+
 * [AWS Setup Guide](https://github.com/ProGamerGov/neural-style-pt/wiki/AWS-Setup-Guide)
 
 * [Converting Caffemodels To PyTorch](https://github.com/ProGamerGov/neural-style-pt/wiki/Converting-Caffemodels-To-PyTorch)
