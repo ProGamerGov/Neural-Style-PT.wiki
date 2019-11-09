@@ -68,6 +68,4 @@ To see what files exist on your Collab instance, click the arrow on the left sid
 
 Here's an image of what your Python3 Notebook will look like before you start editing it: 
 
-![](https://user-images.githubusercontent.com/10626398/68532857-50ed8d80-031a-11ea-8610-caee74c8fe88.png)
-
 ---
