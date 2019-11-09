@@ -111,6 +111,18 @@ And finally you can run the script with:
 !./<script_name.sh>
 ```
 
+
+---
+
+You can mount your Google Drive to your Collab instance by adding the following to a code cell: 
+
+```
+from google.colab import drive
+drive.mount('/content/drive')
+```
+
+
+
 ---
 
 Here's what your Python3 Notebook will look like before you start editing it: 
