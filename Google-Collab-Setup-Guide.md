@@ -91,13 +91,13 @@ Instead of using a bash script, you can simply place all of the commands in the 
 
 **Bash:**
 
-Setup the script somewhere like Github's https://gist.github.com/
-A gist will have a "raw" button on the top right, which will give you the link needed to download the file with !wget.
-Donwload the file with:
+You can download scripts to your Collab instance with:
 
 ```
 !wget <fileurl/script_name.sh>
 ```
+
+Or you can simply upload them via the file browser, by using the upload option or dragging the files onto it.
 
 Then fix the permissions with: 
 
