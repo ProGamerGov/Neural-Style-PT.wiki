@@ -66,6 +66,48 @@ GPU:
 To see what files exist on your Collab instance, click the arrow on the left side and select "Files". You can then choose to download, delete, or rename any of the files that you see.
 
 
+### Multiscale Generation (Multires)
+
+**Code Cell**
+
+Instead of using a bash script, you can simply place all of the commands in the same code cell, or different code cells:
+
+
+```
+!python3 neural_style.py -output_image out1.png -image_size 512
+
+!python3 neural_style.py -output_image out2.png -init image -init_image out1.png -image_size 720
+
+!python3 neural_style.py -output_image out3.png -init image -init_image out2.png -image_size 1024
+
+!python3 neural_style.py -output_image out4.png -init image -init_image out3.png -image_size 1536
+```
+
+
+
+
+**Bash:**
+
+Setup the script somewhere like Github's https://gist.github.com/
+A gist will have a "raw" button on the top right, which will give you the link needed to download the file with !wget.
+Donwload the file with:
+
+```
+!wget <fileurl/script_name.sh>
+```
+
+Then fix the permissions with: 
+
+```
+!chmod u+x ./<script_name.sh>
+```
+
+And finally you can run the script with:
+
+```
+!./<script_name.sh>
+```
+
 ---
 
 Here's what your Python3 Notebook will look like before you start editing it: 
