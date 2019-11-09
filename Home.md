@@ -1,21 +1,33 @@
 Welcome to the neural-style-pt wiki!
 
+
+### Enhancements
+
 * [Alternative Neural Models](https://github.com/ProGamerGov/neural-style-pt/wiki/Other-Models)
 
 * [Scripts That Enhance neural-style-pt](https://github.com/ProGamerGov/neural-style-pt/wiki/Scripts)
 
+
+### Error Messages, Issues, And Solutions
+
+
 * [Error Messages, Issues, And Solutions](https://github.com/ProGamerGov/neural-style-pt/wiki/Error-Messages)
 
-* [Image Formats Supported By neural-style-pt](https://github.com/ProGamerGov/neural-style-pt/wiki/Supported-Image-Formats)
+### Cloud Service Setup Guides
 
 * [Google Collab Setup Guide](https://github.com/ProGamerGov/neural-style-pt/wiki/Google-Collab-Setup-Guide)
 
 * [AWS Setup Guide](https://github.com/ProGamerGov/neural-style-pt/wiki/AWS-Setup-Guide)
 
-* [Converting Caffemodels To PyTorch](https://github.com/ProGamerGov/neural-style-pt/wiki/Converting-Caffemodels-To-PyTorch)
+
+### Other Helpful Information
+
+* [Image Formats Supported By neural-style-pt](https://github.com/ProGamerGov/neural-style-pt/wiki/Supported-Image-Formats)
 
 * [The neural-style Wiki](https://github.com/jcjohnson/neural-style/wiki)
 
 * [The neural-tools Wiki](https://github.com/ProGamerGov/Neural-Tools/wiki)
 
 * [List of User Created Multiscale Generation/Resolution Script Examples](https://github.com/ProGamerGov/Multiscale-Resolution-Scripts/wiki/Bash-Scripts)
+
+* [Converting Caffemodels To PyTorch](https://github.com/ProGamerGov/neural-style-pt/wiki/Converting-Caffemodels-To-PyTorch)
