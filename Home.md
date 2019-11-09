@@ -22,12 +22,12 @@ Welcome to the neural-style-pt wiki!
 
 ### Other Helpful Information
 
-* [Image Formats Supported By neural-style-pt](https://github.com/ProGamerGov/neural-style-pt/wiki/Supported-Image-Formats)
-
 * [The neural-style Wiki](https://github.com/jcjohnson/neural-style/wiki)
 
 * [The neural-tools Wiki](https://github.com/ProGamerGov/Neural-Tools/wiki)
 
 * [List of User Created Multiscale Generation/Resolution Script Examples](https://github.com/ProGamerGov/Multiscale-Resolution-Scripts/wiki/Bash-Scripts)
+
+* [Image Formats Supported By neural-style-pt](https://github.com/ProGamerGov/neural-style-pt/wiki/Supported-Image-Formats)
 
 * [Converting Caffemodels To PyTorch](https://github.com/ProGamerGov/neural-style-pt/wiki/Converting-Caffemodels-To-PyTorch)
