@@ -170,3 +170,14 @@ Other useful commands:
 ```
 
 ---
+
+Here are the times for running 500 iterations with `-image_size=512` on a Tesla T4 with different settings:
+* `-backend nn -optimizer lbfgs`: 72 seconds
+* `-backend nn -optimizer adam`: 66 seconds
+* `-backend cudnn -optimizer lbfgs`: 48 seconds
+* `-backend cudnn -optimizer adam`: 40 seconds
+* `-backend cudnn -cudnn_autotune -optimizer lbfgs`: 51 seconds
+* `-backend cudnn -cudnn_autotune -optimizer adam`: 43 seconds
+
+
+---
