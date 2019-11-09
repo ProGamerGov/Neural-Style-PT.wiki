@@ -121,6 +121,13 @@ from google.colab import drive
 drive.mount('/content/drive')
 ```
 
+To check whether your instance is using a Tesla K80 or a Tesla T4, add the following code to a cell and then run it:
+
+```
+import torch
+torch.cuda.device_count()
+torch.cuda.get_device_name(0)
+```
 
 
 ---
