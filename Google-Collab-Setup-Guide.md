@@ -73,7 +73,7 @@ To see what files exist on your Collab instance, click the arrow on the left sid
 
 **Code Cell**
 
-Instead of using a bash script, you can simply place all of the commands in the same code cell, or different code cells:
+Instead of using a bash script, you can simply place all of the commands in the same code cell, or different code cells. If you use multiple code cells, then you will have to run each cell manually one after the other unless you navigate to "Runtime > Run all":
 
 
 ```
