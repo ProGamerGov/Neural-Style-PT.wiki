@@ -177,7 +177,7 @@ Other useful commands:
 
 ---
 
-- Collab instances will use either a Tesla K80 or Tesla T4. You can find information about the speed of a Tesla K80 on the neural-style-pt README.
+- Collab instances will use either a Tesla K80 or Tesla T4. You can find information about the speed of a Tesla K80 on the [neural-style-pt README](https://github.com/ProGamerGov/neural-style-pt#speed).
 
 Here are the times for running 500 iterations with `-image_size=512` on a Tesla T4 with different settings:
 * `-backend nn -optimizer lbfgs`: 72 seconds
