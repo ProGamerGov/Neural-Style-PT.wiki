@@ -66,6 +66,10 @@ GPU:
 To see what files exist on your Collab instance, click the arrow on the left side and select "Files". You can then choose to download, delete, or rename any of the files that you see.
 
 
-Here's an image of what your Python3 Notebook will look like before you start editing it: 
+Here's what your Python3 Notebook will look like before you start editing it: 
+
+![](https://user-images.githubusercontent.com/10626398/68532923-1c2e0600-031b-11ea-8263-56a18c4739f3.png)
+
+![](https://user-images.githubusercontent.com/10626398/68532925-1d5f3300-031b-11ea-9d1e-3e57f87b70af.png)
 
 ---
