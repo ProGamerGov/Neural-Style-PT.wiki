@@ -4,7 +4,7 @@
 
 ---
 
-## Setup:
+## Setup
 
 Go to: https://colab.research.google.com and select a new Python3 Notebook.
 
