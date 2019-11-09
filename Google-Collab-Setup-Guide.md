@@ -126,6 +126,14 @@ The file browser:
 
 ![](https://user-images.githubusercontent.com/10626398/68533759-9dd66180-0324-11ea-82b8-0de6d4f00292.png)
 
+Create a new code cell:
+
+![](https://user-images.githubusercontent.com/10626398/68533844-9d8a9600-0325-11ea-864a-8f8a67952386.png)
+
+You can change a code cell's position with the arrows on the right, or delete the cell with the delete option:
+
+![](https://user-images.githubusercontent.com/10626398/68533845-9e232c80-0325-11ea-8c57-88d169ea0148.png)
+
 Running the code:
 
 ![](https://user-images.githubusercontent.com/10626398/68533760-9e6ef800-0324-11ea-940e-ba277c073508.png)
