@@ -167,6 +167,8 @@ Other useful commands:
 !ls   # Get list of items in a directory
 
 !rm -rf <filename> # Delete specified file or directory 
+
+!wget <fileurl> # This will download the specified file
 ```
 
 ---
