@@ -78,3 +78,22 @@ And zoomed in:
 ![](https://user-images.githubusercontent.com/10626398/68532925-1d5f3300-031b-11ea-9d1e-3e57f87b70af.png)
 
 ---
+
+
+You can display an image in a code cell with the following code:
+
+```
+from IPython.display import Image
+# Add any image from the list to inside the brackets after "Image", to display it
+Image("out.png")
+```
+
+Other useful commands:
+
+```
+!ls   # Get list of items in a directory
+
+!rm -rf <filename> # Delete specified file or directory 
+```
+
+---
