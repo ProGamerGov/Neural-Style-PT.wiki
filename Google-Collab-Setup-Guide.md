@@ -122,6 +122,9 @@ And zoomed in:
 
 ![](https://user-images.githubusercontent.com/10626398/68532925-1d5f3300-031b-11ea-9d1e-3e57f87b70af.png)
 
+The file browser: 
+
+![guide6](https://user-images.githubusercontent.com/10626398/68533733-6a93d280-0324-11ea-9bf2-03e53d1c66d9.PNG)
 ---
 
 
