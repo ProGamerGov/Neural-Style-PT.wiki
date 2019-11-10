@@ -143,6 +143,8 @@ torch.cuda.get_device_name(0)
 
 ---
 
+### Visual Guide
+
 Here's what your Python3 Notebook will look like before you start editing it: 
 
 ![](https://user-images.githubusercontent.com/10626398/68532923-1c2e0600-031b-11ea-8263-56a18c4739f3.png)
