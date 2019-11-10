@@ -11,7 +11,7 @@ Google Colaboratory offers free access to a single 12GB NVIDIA Tesla T4 or Tesla
 
 ### Quick Start
 
-1. Go to this link: https://gist.github.com/ProGamerGov/3ed5e5c5e2661be2a79548a420ea3004
+1. Go to this link: https://gist.github.com/ProGamerGov/d1d1b660bc960fbcf5b89a368a172005
 
 2. Click on the "Open in Collab" button at the top.
 
