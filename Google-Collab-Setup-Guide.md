@@ -24,6 +24,8 @@ Collab lets you run terminal commands by adding the `!` character as the first c
 
 4. You can now use your own parameters, or mess around with the example parameters. Just make sure that you only run the cell with your parameters.
 
+5. Refer to the [visual guide](https://github.com/ProGamerGov/neural-style-pt/wiki/Google-Collab-Setup-Guide#visual-guide) for more information on how to upload, download, and delete files.
+
 
 ### Github
 
