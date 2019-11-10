@@ -9,11 +9,6 @@ Google Colaboratory offers free access to a single 12GB NVIDIA Tesla T4 or Tesla
 
 ## Setup
 
-Go to: https://colab.research.google.com and select a new Python3 Notebook.
-
-Collab lets you run terminal commands by adding the `!` character as the first character for the command.
-
-
 ### Quick Start
 
 1. Go to this link: https://gist.github.com/ProGamerGov/3ed5e5c5e2661be2a79548a420ea3004
@@ -28,6 +23,10 @@ Collab lets you run terminal commands by adding the `!` character as the first c
 
 
 ### Github
+
+Go to: https://colab.research.google.com and select a new Python3 Notebook.
+
+Collab lets you run terminal commands by adding the `!` character as the first character for the command.
 
 To enable GPU usage navigate to: "Edit > Notebook settings" or "Runtime > Change runtime type" and select GPU as your Hardware accelerator. Note that you will have to reinstall neural-style-pt if you change your hardware accelerator. 
 
