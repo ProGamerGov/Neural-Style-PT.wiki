@@ -16,7 +16,14 @@ Collab lets you run terminal commands by adding the `!` character as the first c
 
 ### Quick Start
 
-- Click on this gist: https://gist.github.com/ProGamerGov/3ed5e5c5e2661be2a79548a420ea3004, and then click the "Open in Collab" link at the very top. This will load up Collab with a fully setup notebook.
+1. Go to this link: https://gist.github.com/ProGamerGov/3ed5e5c5e2661be2a79548a420ea3004
+
+2. Click on the "Open in Collab" button at the top.
+
+3. Then follow the instructions in the setup cell's comments (basically enable GPU hardware), before running it.
+
+4. You can now use your own parameters, or mess around with the example parameters. Just make sure that you only run the cell with your parameters.
+
 
 ### Github
 
