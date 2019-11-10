@@ -14,6 +14,10 @@ Go to: https://colab.research.google.com and select a new Python3 Notebook.
 Collab lets you run terminal commands by adding the `!` character as the first character for the command.
 
 
+### Quick Start
+
+Click on this gist: https://gist.github.com/ProGamerGov/1749bac4f0c0efd24c1b4161cbfb30e3, and then click the "Open in Collab" link at the very top. This will load up Collab with a fully setup notebook.
+
 ### Github
 
 To enable GPU usage navigate to: "Edit > Notebook settings" or "Runtime > Change runtime type" and select GPU as your Hardware accelerator. Note that you will have to reinstall neural-style-pt if you change your hardware accelerator. 
