@@ -176,6 +176,10 @@ Other useful commands:
 !rm -rf <filename> # Delete specified file or directory 
 
 !wget <fileurl> # This will download the specified file
+
+!mv <oldpath> <newpath> # Move a file or folder from one location to another.
+
+!cp -r <oldpath> <newpath> # Copy a file or folder from one location to another.
 ```
 
 ---
