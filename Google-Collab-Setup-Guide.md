@@ -41,6 +41,8 @@ Create a new code cell, add the following code to it, then click the play button
 !rm -rf neural-style-pt
 
 !python3 models/download_models.py
+
+!wget https://raw.githubusercontent.com/ProGamerGov/Neural-Tools/master/linear-color-transfer.py
 ```
 
 If successful, then you should see an output similar to this:
