@@ -171,6 +171,11 @@ Running the code:
 
 ![](https://user-images.githubusercontent.com/10626398/68533760-9e6ef800-0324-11ea-940e-ba277c073508.png)
 
+
+You can add the folder containing all the models from [Alternative Neural Models](https://github.com/ProGamerGov/neural-style-pt/wiki/Other-Models) to your own Google Drive, for easy usage of them:
+
+![](https://user-images.githubusercontent.com/10626398/68595462-5e795380-0491-11ea-8c5a-78fd2d835ef2.png)
+
 ---
 
 
