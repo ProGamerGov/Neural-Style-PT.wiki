@@ -4,7 +4,7 @@
 
 ---
 
-While neural-style-pt is very similar to the original [neural-style](https://github.com/jcjohnson/neural-style), there are some important changes:
+While neural-style-pt is very similar to the original [neural-style](https://github.com/jcjohnson/neural-style), there are some differences that you may have to take into account:
 
 * The `-multigpu_strategy` parameter was renamed to `-multidevice_strategy`. This change reflects PyTorch's ability to you any combination of CPUs and GPUs as devices.
 
