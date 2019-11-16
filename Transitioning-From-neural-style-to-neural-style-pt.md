@@ -14,7 +14,7 @@ While neural-style-pt is very similar to the original [neural-style](https://git
 
 * The `-normalize_gradients` parameter has thus far not replicated, though you can use `-content_weight 0` to achieve a similar effect.
 
-* The `-style_image` parameter is capable of loading all the images in a folder. You can use any combination of images and image directories/folders as long as they are separated by a comma.
+* The `-style_image` parameter is capable of loading all the images in a folder. You can use any combination of images and image directories/folders as long as they are separated by a comma. Ex: `-style_image style1.jpg,styles_folder,style2.png,art_dir`, where `styles_folder` and `art_dir` contain style images(s).
 
 * The `-gpu` parameter now reads the character `c` as the cpu instead of `-1`.
 
