@@ -64,7 +64,7 @@ ERROR: Command errored out with exit status 1: 'c:\users\user\appdata\local\prog
 C:\WINDOWS\system32>
 ```
 
-**Solution:** Due to an issue with the PyTorch package, you'll have to first visit https://pytorch.org/ to get the correct pip3 command to install Torch on Windows. Ex: `pip3 install torch===1.2.0 torchvision===0.4.0 -f https://download.pytorch.org/whl/torch_stable.html`
+**Solution:** Due to an issue with the PyTorch package, you'll have to first visit https://pytorch.org/ to get the correct pip3 command to install Torch on Windows. Ex: `pip3 install torch===1.3.1 torchvision===0.4.2 -f https://download.pytorch.org/whl/torch_stable.html`
 
 See the [neural-style-pt Windows Installation Guide](https://github.com/ProGamerGov/neural-style-pt/blob/master/INSTALL.md#windows-installation) for more details.
 
