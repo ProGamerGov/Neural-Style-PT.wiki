@@ -30,4 +30,6 @@ Welcome to the neural-style-pt wiki!
 
 * [Image Formats Supported By neural-style-pt](https://github.com/ProGamerGov/neural-style-pt/wiki/Supported-Image-Formats)
 
+* [Transitioning From neural-style To neural-style-pt](https://github.com/ProGamerGov/neural-style-pt/wiki/Transitioning-from-neural-style-to-neural-style-pt)
+
 * [Converting Caffemodels To PyTorch](https://github.com/ProGamerGov/neural-style-pt/wiki/Converting-Caffemodels-To-PyTorch)
