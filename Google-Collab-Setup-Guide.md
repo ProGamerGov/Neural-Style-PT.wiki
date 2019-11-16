@@ -143,6 +143,12 @@ torch.cuda.device_count()
 torch.cuda.get_device_name(0)
 ```
 
+To check what backends are available:
+
+```
+import torch
+print(*torch.__config__.show().split("\n"), sep="\n")
+```
 
 ---
 
