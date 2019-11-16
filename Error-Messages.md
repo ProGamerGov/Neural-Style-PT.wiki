@@ -66,6 +66,8 @@ C:\WINDOWS\system32>
 
 **Solution:** Due to an issue with the PyTorch package, you'll have to first visit https://pytorch.org/ to get the correct pip3 command to install Torch on Windows. Ex: `pip3 install torch===1.3.1 torchvision===0.4.2 -f https://download.pytorch.org/whl/torch_stable.html`
 
+Once PyTorch has been installed, you can install neural-style-pt via pip like normal.
+
 See the [neural-style-pt Windows Installation Guide](https://github.com/ProGamerGov/neural-style-pt/blob/master/INSTALL.md#windows-installation) for more details.
 
 
@@ -77,7 +79,7 @@ C:\WINDOWS\system32>neural-style
 operable program or batch file.
 ```
 
-**Solution:** Unknown
+**Solution:** Update to the latest version of the neural-style-pt pip package.
 
 ---
 
