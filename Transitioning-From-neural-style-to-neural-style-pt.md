@@ -1,6 +1,6 @@
 ---
 
-# Transitioning from neural-style to neural-style-pt
+# Transitioning From neural-style to neural-style-pt
 
 ---
 
