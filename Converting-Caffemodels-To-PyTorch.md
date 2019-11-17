@@ -82,6 +82,9 @@ python t7_to_state_dict.py --input_t7 VGG_ILSVRC_19_layers.t7 --model_name VGG_I
 
 * The `t7_to_state_dict.py` has been modified so that the `--model_name` parameter value is used to search for the definition used to convert the model. Only VGG-16, VGG-19, and NIN models are supported currently, though it should be easy to add support for other models. 
 
+
+To correct the model file's weight and bias names so that it's compatible with neural-style-pt, you can use this script: https://gist.github.com/ProGamerGov/1bc833a8ae91f81e7e40037d052f8193
+
 ---
 
 You can find a list of Caffe models that should be compatible with these conversion scripts, on the Neural-Style wiki: https://github.com/jcjohnson/neural-style/wiki/Using-Other-Neural-Models
