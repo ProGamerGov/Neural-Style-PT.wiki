@@ -30,6 +30,8 @@ You can follow the setup guide from [Neural-Style's INSTALL.md](https://github.c
 
 ## PyTorch: 
 
+PyTorch removed support for Torch model conversions after version 0.4.1, so make sure to install version 0.4.1 if you want to convert models:
+
 ```
 pip3 install torch==0.4.1 torchvision==0.2.1
 ```
