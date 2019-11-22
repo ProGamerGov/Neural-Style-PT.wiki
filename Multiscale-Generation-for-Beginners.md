@@ -60,6 +60,13 @@ The second, third, forth, etc... runs use the previous run's output image as the
 
 It was also discovered that matching input image histograms, improve style transfer results. You can find histogram matching scripts here: https://github.com/ProGamerGov/Neural-Tools
 
+On Linux you can download the histogram matching scripts via: 
+
+```
+wget -c https://raw.githubusercontent.com/ProGamerGov/Neural-Tools/master/linear-color-transfer.py
+
+wget -c https://raw.githubusercontent.com/ProGamerGov/Neural-Tools/master/lum-transfer.py
+```
 
 You can do histogram matching after every style transfer script like this:
 
