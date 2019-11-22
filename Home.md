@@ -2,7 +2,7 @@ Welcome to the neural-style-pt wiki!
 
 
 
-### Basic Information
+### Beginner Information
 
 * [Multiscale Generation for Beginners](https://github.com/ProGamerGov/neural-style-pt/wiki/Multiscale-Generation-for-Beginners)
 
