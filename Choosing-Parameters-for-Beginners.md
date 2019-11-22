@@ -5,7 +5,7 @@
 ---
 
 
-## Selecting Images
+## Content & Style Images
 
 By default, almost any image can be used for either the content or style image inputs. Though content and style images with similar shapes, features, color, content/detail ratios (ex: a painted portrait and an image of someone where both figures are roughly the same size, with the same size background), have been found to work particularly well.
 
