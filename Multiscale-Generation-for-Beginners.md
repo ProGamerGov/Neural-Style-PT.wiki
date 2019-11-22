@@ -26,6 +26,30 @@ Basically the closer the image size to the training data image size used to trai
 
 So, multires is essentially running a style transfer script repeatedly to increment the output image to the desired size.
 
+
+
+---
+
+
+For this example, imagine that you run out of memory with `-image_size 1024`. To resolve this you change the optimizer to Adam, and this lets you use the 1024px image size. But then you are back to running out of memory again with `-image_size 1024`. To resolve this a second time, you change the model to a VGG16 model that requires less resources. However, you still want to get to 1920px, so you eventually end up using the NIN model because it uses the least resources. It's also important to note that you have to specify layers when using NIN, because it's layer names are different. You can find a list of all NIN's layers [here](https://github.com/ProGamerGov/neural-style-pt/wiki/Other-Models#nin). Note that you may have to play around with other parameters like content and style weights when changing the model or optimizer. 
+
+```
+python3 neural_style.py -output_image out1.png -image_size 512
+
+python3 neural_style.py -output_image out2.png -init image -init_image out1.png -image_size 720
+
+python3 neural_style.py -output_image out3.png -init image -init_image out2.png -image_size 1024 -optimizer adam
+
+python3 neural_style.py -output_image out4.png -init image -init_image out3.png -image_size 1536 -optimizer adam -model_file models/vgg16-00b39a1b.pth
+
+python3 neural_style.py -output_image out5.png -init image -init_image out4.png -image_size 1920 -optimizer adam -model_file models/nin_imagenet.pth -content_layers relu0,relu3,relu7,relu12 -style_layers relu0,relu3,relu7,relu12
+```
+
+When you run the code yourself, the points where you run out of memory may be different. 
+
+
+---
+
 ---
 
 Sometimes, I like to run my multires scripts multiple times like this, because I find it makes the results look better: 
