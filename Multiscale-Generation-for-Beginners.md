@@ -140,6 +140,11 @@ python linear-color-transfer.py --target_image out2.png --source_image style_ima
 python3 neural_style.py -content_image content_hist.png -style_image style_image.png -output_image out3.png -init image -init_image out2_hist.png -image_size 1024
 ```
 
+
+---
+
+Note that the above examples are meant to be simple so that individuals can see how things work. They are missing important parameters like `-backend cudnn` and `-cudnn_autotune` to lower GPU memory usage and speed things up. 
+
 ---
 
 ## Other Examples
