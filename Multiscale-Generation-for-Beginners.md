@@ -117,3 +117,14 @@ python3 neural_style.py -content_image content_hist.png -style_image style_image
 ```
 
 ---
+
+## Other Examples
+
+You find other examples of multiscale generation scripts at these links:
+
+* https://github.com/ProGamerGov/Multiscale-Resolution-Scripts
+
+* https://github.com/ProGamerGov/Multiscale-Resolution-Scripts/wiki
+
+
+---
