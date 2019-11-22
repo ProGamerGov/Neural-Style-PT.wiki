@@ -47,6 +47,11 @@ python3 neural_style.py -output_image out5.png -init image -init_image out4.png 
 
 When you run the code yourself, the points where you run out of memory may be different. 
 
+For the above example, instead of the NIN model, you could instead use the pruned VGG-16 model. The prunned VGG-16 uses less memory than the other VGG-16 models, and seems have an output quality a bit higher than the NIN model (though quality is still lower than the other non pruned models). The pruned VGG-16 model also uses the same layers as a standard VGG-16 model.
+
+```
+python3 neural_style.py -output_image out5.png -init image -init_image out4.png -image_size 1920 -optimizer adam -model_file models/channel_pruning.pth
+```
 
 ---
 
