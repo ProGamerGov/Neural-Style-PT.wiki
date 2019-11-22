@@ -95,7 +95,7 @@ You can find other examples of parameters used by others in these places:
 
 * https://github.com/ProGamerGov/Neural-Tools/wiki
 
-You can also find parameters shared by others at these links: 
+You can also find parameters shared by others at these links (using the location's local search feature): 
 
 * https://github.com/jcjohnson/neural-style/issues
 
