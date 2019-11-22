@@ -1,12 +1,14 @@
 ---
 
-## Multiscale Generation
+# Multiscale Generation
 
 When starting off, you want to maximize quality by using the L-BFGS optimizer and a non-pruned Visual Geometry Group (VGG) model. After the image size gets too large and runs out of memory, then you start using Adam. After that runs out of memory, then you transition to the channel pruning/NIN models with Adam.
 
 If you want to repeat the multiscale resolution script a few times to enhance output image quality, then you go back to step 1 when L-BFGS and your non-pruned VGG model run out of memory. This helps maximize output image quality.
 
 ---
+
+### The Basics
 
 For a simple example, this is what you are essentially doing with multires:
 
@@ -30,6 +32,7 @@ So, multires is essentially running a style transfer script repeatedly to increm
 
 ---
 
+### Avoiding Out of Memory Errors
 
 For this example, imagine that you run out of memory with `-image_size 1024`. To resolve this you change the optimizer to Adam, and this lets you use the 1024px image size. But then you are back to running out of memory again with `-image_size 1536`. To resolve this a second time, you change the model to a VGG16 model that requires less resources. However, you still want to get to 1920px, so you eventually end up using the NIN model because it uses the least resources. It's also important to note that you have to specify layers when using NIN, because it's layer names are different. You can find a list of all NIN's layers [here](https://github.com/ProGamerGov/neural-style-pt/wiki/Other-Models#nin). Note that you may have to play around with other parameters like content and style weights when changing the model or optimizer. 
 
@@ -56,6 +59,8 @@ python3 neural_style.py -output_image out5.png -init image -init_image out4.png 
 ---
 
 ---
+
+### Multiple Runs
 
 Sometimes, I like to run my multires scripts multiple times like this, because I find it makes the results look better: 
 
@@ -86,6 +91,8 @@ The second, third, forth, etc... runs use the previous run's output image as the
 ---
 
 ---
+
+### Histogram Matching
 
 It was also discovered that matching input image histograms, improve style transfer results. You can find histogram matching scripts here: https://github.com/ProGamerGov/Neural-Tools
 
