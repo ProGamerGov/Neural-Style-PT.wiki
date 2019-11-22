@@ -1,6 +1,12 @@
 Welcome to the neural-style-pt wiki!
 
 
+
+### Basic Information
+
+* [Multiscale Generation for Beginners](https://github.com/ProGamerGov/neural-style-pt/wiki/Multiscale-Generation-for-Beginners)
+
+
 ### Enhancements
 
 * [Alternative Neural Models](https://github.com/ProGamerGov/neural-style-pt/wiki/Other-Models)
