@@ -111,7 +111,7 @@ python3 neural_style.py \
 ```
 
 
-You should also be aware that different library versions, OS versions, CUDA/cuDNN versions, etc... will change the results that a specific seed value will give you. This means that your results may not be the exact same as the example output images shown below.
+You should also be aware that different software library versions, OS versions, CUDA/cuDNN versions, etc... will change the results that a specific seed value will give you. This means that your results may not be the exact same as the example output images shown below.
 
 
 ### Step Parameters  
