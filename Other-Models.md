@@ -92,6 +92,8 @@ Source: https://github.com/ProGamerGov/pytorch-nin, https://gist.github.com/mave
 
 Similar to VGG-ILSVRC-16, but tends to create more smooth/clean results. Same resource usage as VGG-16. Released in 2016.
 
+* This model has been found to produce smother/cleaner results when compared to the other VGG-16 models.
+
 Model file: `VGG16_SOD_finetune.pth` 
 
 Usable layers: relu1_1, relu1_2, relu2_1, relu2_2, relu3_1, relu3_2, relu3_3, relu4_1, relu4_2, relu4_3, relu5_1, relu5_2, relu5_3
