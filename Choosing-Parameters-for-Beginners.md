@@ -185,7 +185,7 @@ python3 neural_style.py -seed 876 -tv_weight 0 -output_image out6.png -init imag
 
 ### Using Histogram Matching
 
-Now, let's try the above example with histogram matching.
+Now, let's try the above example with histogram matching!
 
 Here's what the content image looks like below, after having it's histogram changed to the style image's histogram:
 
