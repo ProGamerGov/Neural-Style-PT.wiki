@@ -4,6 +4,8 @@ Welcome to the neural-style-pt wiki!
 
 ### Beginner Information
 
+* [Choosing Parameters for Beginners](https://github.com/ProGamerGov/neural-style-pt/wiki/Choosing-Parameters-for-Beginners)
+
 * [Multiscale Generation for Beginners](https://github.com/ProGamerGov/neural-style-pt/wiki/Multiscale-Generation-for-Beginners)
 
 
