@@ -91,7 +91,166 @@ The `-cudnn_autotune` uses a little extra memory to try and speed things up. You
 ---
 
 
+## Putting It All Together
 
+
+If you are not familiar with the concept of multiscale generation and why it's used, please read the [Multiscale Generation for Beginners](https://github.com/ProGamerGov/neural-style-pt/wiki/Multiscale-Generation-for-Beginners) guide before continuing.
+
+### A Quick Note
+
+The `\` character makes the subsequent lines be treated like part of the same line, to make thinhgs more easily readable for humans. The two example below are exactly the same when run:
+
+```
+python3 neural_style.py -output_image out1.png -image_size 512
+```
+
+```
+python3 neural_style.py \
+-output_image out1.png \
+-image_size 512
+```
+
+
+### Step Parameters  
+ 
+Below you will be walked through creating a multiscale generation script:
+
+
+
+We'll start with these input images:
+
+<div align="center">
+<img src="https://raw.githubusercontent.com/ProGamerGov/neural-style-pt/master/examples/inputs/brad_pitt.jpg" width="250px">
+<img src="https://raw.githubusercontent.com/ProGamerGov/neural-style-pt/master/examples/inputs/starry_night_google.jpg" width="250px">
+</div>
+
+```
+# Step 1
+python3 neural_style.py -seed 876 -tv_weight 0 -output_image out1.png -init image \
+-image_size 512 -num_iterations 1500 -content_weight 0.5 -style_weight 4000 \
+-save_iter 0 -backend cudnn -cudnn_autotune \
+-content_image examples/inputs/brad_pitt.jpg -style_image examples/inputs/starry_night_google.jpg
+
+# Step 2
+python3 neural_style.py -seed 876 -tv_weight 0 -output_image out2.png -init image \
+-init_image out1.png -image_size 720 -num_iterations 1000 -save_iter 0 \
+-content_weight 0.5 -style_weight 4000 -backend cudnn -cudnn_autotune \
+-content_image examples/inputs/brad_pitt.jpg -style_image examples/inputs/starry_night_google.jpg
+
+# Step 3
+python3 neural_style.py -seed 876 -tv_weight 0 -output_image out3.png -init image \
+-init_image out2.png -image_size 1024 -num_iterations 500 -save_iter 0 \
+-content_weight 0.5 -style_weight 4000 -backend cudnn -cudnn_autotune \
+-content_image examples/inputs/brad_pitt.jpg -style_image examples/inputs/starry_night_google.jpg
+
+# Step 4
+python3 neural_style.py -seed 876 -tv_weight 0 -output_image out4.png -init image \
+-init_image out3.png -image_size 1536 -num_iterations 200 -save_iter 0 \
+-content_weight 0.5 -style_weight 4000 -backend cudnn -cudnn_autotune \
+-content_image examples/inputs/brad_pitt.jpg -style_image examples/inputs/starry_night_google.jpg
+
+# Step 5
+python3 neural_style.py -seed 876 -tv_weight 0 -output_image out5.png -init image \
+-init_image out4.png -image_size 1664 -num_iterations 200 -save_iter 0 \
+-content_weight 0.5 -style_weight 4000 -backend cudnn -cudnn_autotune \
+-content_image examples/inputs/brad_pitt.jpg -style_image examples/inputs/starry_night_google.jpg
+
+# Step 6
+python3 neural_style.py -seed 876 -tv_weight 0 -output_image out6.png -init image \
+-init_image out5.png -image_size 1920 -num_iterations 200 -save_iter 0 \
+-content_weight 0.5 -style_weight 4000 -backend cudnn -cudnn_autotune -optmizer adam \
+-content_image examples/inputs/brad_pitt.jpg -style_image examples/inputs/starry_night_google.jpg
+```
+
+* To start, the `-num_iterations` parameter has been set to `1500` iterations for step 1. Step 2 has been set to `1000` iterations, step 3 has been set to `500` iterations, and steps 4-6 have been set to `200` iterations. Most of the major stylization occurs on the lower steps, which is why they have more iterations. Higher steps only have to increase the output image resolution and perfect the work of the lower steps. 
+
+* The `-save_iter` parameter has been set to `0` for the purpose of making the outputs produced by this example more clear.
+
+* The `-content_weight` has been set to `0.5` and the `-style_weight` parameter has been set to `4000`. Being such a large ratio, `-init image` must be used on step 1 for the content image to have a noticeable effect on the output image. 
+
+* The `-optimizer` parameter is set to `adam` on step 6 to avoid an out of memory error.
+
+* The `-backend` parameter is set to `cudnn` in order to reduce memory usage and speed things up. The `-cudnn_autotune` parameter is used to farther speed up the style transfer process.
+
+* The value that the `-image_size` parameter increases by each step should not be too large or else the network will not be able to properly increase the output image's quality as it's size goes up. Too few iterations on a step will also prevent the network from increasing the output image's quality.
+
+
+#### The Results
+
+
+![](https://user-images.githubusercontent.com/10626398/69486732-b0818800-0e46-11ea-9335-a1c8d99c23c3.jpg)
+
+
+---
+
+### Using Histogram Matching
+
+Now, let's try the above example with histogram matching.
+
+Here's what the content image looks like below, after having it's histogram changed to the style image's histogram:
+
+<div align="center">
+<img src="https://user-images.githubusercontent.com/10626398/69486799-7b296a00-0e47-11ea-84b7-cfb30999b698.png" width="250px">
+</div>
+
+And here's the full histogram matching example code:
+
+
+```
+python3 linear-color-transfer.py --target_image examples/inputs/brad_pitt.jpg \
+--source_image examples/inputs/starry_night_google.jpg --output_image content_hist.png
+
+# Step 1
+python3 neural_style.py -seed 876 -tv_weight 0 -output_image out1.png -init image \
+-image_size 512 -num_iterations 1500 -content_weight 0.5 -style_weight 4000 \
+-save_iter 0 -backend cudnn -cudnn_autotune \
+-content_image content_hist.png -style_image examples/inputs/starry_night_google.jpg
+
+python3 linear-color-transfer.py -t out1.png -s examples/inputs/starry_night_google.jpg -o out1_hist.png
+
+# Step 2
+python3 neural_style.py -seed 876 -tv_weight 0 -output_image out2.png -init image \
+-init_image out1_hist.png -image_size 720 -num_iterations 1000 -save_iter 0 \
+-content_weight 0.5 -style_weight 4000 -backend cudnn -cudnn_autotune \
+-content_image content_hist.png -style_image examples/inputs/starry_night_google.jpg
+
+python3 linear-color-transfer.py -t out2.png -s examples/inputs/starry_night_google.jpg -o out2_hist.png
+
+# Step 3
+python3 neural_style.py -seed 876 -tv_weight 0 -output_image out3.png -init image \
+-init_image out2_hist.png -image_size 1024 -num_iterations 500 -save_iter 0 \
+-content_weight 0.5 -style_weight 4000 -backend cudnn -cudnn_autotune \
+-content_image content_hist.png -style_image examples/inputs/starry_night_google.jpg
+
+python3 linear-color-transfer.py -t out3.png -s examples/inputs/starry_night_google.jpg -o out3_hist.png
+
+# Step 4
+python3 neural_style.py -seed 876 -tv_weight 0 -output_image out4.png -init image \
+-init_image out3_hist.png -image_size 1536 -num_iterations 200 -save_iter 0 \
+-content_weight 0.5 -style_weight 4000 -backend cudnn -cudnn_autotune \
+-content_image examples/inputs/brad_pitt.jpg -style_image examples/inputs/starry_night_google.jpg
+
+python3 linear-color-transfer.py -t out4.png -s examples/inputs/starry_night_google.jpg -o out4_hist.png
+
+# Step 5
+python3 neural_style.py -seed 876 -tv_weight 0 -output_image out5.png -init image \
+-init_image out4_hist.png -image_size 1664 -num_iterations 200 -save_iter 0 \
+-content_weight 0.5 -style_weight 4000 -backend cudnn -cudnn_autotune \
+-content_image examples/inputs/brad_pitt.jpg -style_image examples/inputs/starry_night_google.jpg
+
+python3 linear-color-transfer.py -t out5.png -s examples/inputs/starry_night_google.jpg -o out5_hist.png
+
+# Step 6
+python3 neural_style.py -seed 876 -tv_weight 0 -output_image out6.png -init image \
+-init_image out5_hist.png -image_size 1920 -num_iterations 200 -save_iter 0 \
+-content_weight 0.5 -style_weight 4000 -backend cudnn -cudnn_autotune -optmizer adam \
+-content_image examples/inputs/brad_pitt.jpg -style_image examples/inputs/starry_night_google.jpg
+```
+
+#### The Results
+
+
+![](https://user-images.githubusercontent.com/10626398/69486827-ebd08680-0e47-11ea-8d0b-74c3233a069d.jpg)
 
 
 ---
