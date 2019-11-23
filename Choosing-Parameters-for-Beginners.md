@@ -98,7 +98,7 @@ If you are not familiar with the concept of multiscale generation and why it's u
 
 ### A Quick Note
 
-The `\` character makes the subsequent lines be treated like part of the same line, to make thinhgs more easily readable for humans. The two example below are exactly the same when run:
+The `\` character makes the subsequent lines be treated like part of the same line, to make things more easily readable for humans. The two example below are exactly the same when run:
 
 ```
 python3 neural_style.py -output_image out1.png -image_size 512
