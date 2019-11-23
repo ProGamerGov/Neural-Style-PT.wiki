@@ -35,7 +35,7 @@ For the basic multiscale generation example, we will add a seed value to make ou
 ```
 python3 neural_style.py -seed 876 -tv_weight 0 -output_image out1.png -image_size 512
 
-python3 neural_style.py -seed 876 -tw_weight 0 -output_image out2.png -init image -init_image out1.png -image_size 720
+python3 neural_style.py -seed 876 -tv_weight 0 -output_image out2.png -init image -init_image out1.png -image_size 720
 
 python3 neural_style.py -seed 876 -tv_weight 0 -output_image out3.png -init image -init_image out2.png -image_size 1024
 
