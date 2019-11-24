@@ -70,6 +70,11 @@ Lower layers focus on details like texture and color, higher layers focus on obj
 For the purpose of style transfer, the chosen style layers will affect the output image far more than the chosen content layers.
 
 
+### Pooling
+
+
+The original research paper used average pooling, but users have found that max pooling gives better results. By default the `-pooling` parameter is set to `max`, so you don't have to specify max pooling.
+
 
 
 ### Output Images
