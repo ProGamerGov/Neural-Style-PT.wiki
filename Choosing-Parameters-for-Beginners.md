@@ -79,7 +79,7 @@ The original research paper used average pooling, but users have found that max 
 
 ### Printing Iterations 
 
-By default iteration loss values are printed every 50 iterations. But you can change that with the `-print_iter` parameter. Loss values should decrease as more iterations pass, if everything is working correctly. 
+By default iteration loss values are printed every 50 iterations. But you can change that with the `-print_iter` parameter. Loss values should decrease as more iterations are performed, if everything is working correctly. 
 
 
 
