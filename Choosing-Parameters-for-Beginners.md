@@ -90,6 +90,7 @@ Generally, you want to avoid making your artwork look like a cheap filter, and m
 
 There is also the issue of whether your artwork looks unique enough from your input images. You an use https://www.tineye.com/ and Google Reverse Image Search to see if they can figure out what my content image is, and then judge just how "unique" your artwork is based on that. If you are using personal images that aren't easily found on the internet, then both TinEye and Google Reverse Image search won't work at all for this test. 
 
+The output image format is specified by the extension used in the output image's name. You can find a list of all possible output image formats [here](https://github.com/ProGamerGov/neural-style-pt/wiki/Supported-Image-Formats).
 
 ### GPU Parameters
 
