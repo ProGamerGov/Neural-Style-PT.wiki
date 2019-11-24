@@ -109,7 +109,7 @@ Source: https://www.cs.bu.edu/groups/ivc/Subitizing/model/VGG16/
 
 ### **VGG16-Stylized-ImageNet** from **ImageNet-trained CNNs are biased towards texture; increasing shape bias improves accuracy and robustness**
 
-A VGG-16 model trained on a stylized version of the standard ImageNet dataset. The ImageNet dataset used to train the model was stylized with [pytorch-AdaIN](https://github.com/naoto0804/pytorch-AdaIN), which is based on the 'Arbitrary Style Transfer in Real-time with Adaptive Instance Normalization' [Huang+, ICCV2017].
+A VGG-16 model trained on a stylized version of the standard ImageNet dataset. The ImageNet dataset used to train the model was stylized with [pytorch-AdaIN](https://github.com/naoto0804/pytorch-AdaIN), which is based on 'Arbitrary Style Transfer in Real-time with Adaptive Instance Normalization' [Huang+, ICCV2017].
 
 * Please note that the `VGG16-Stylized-ImageNet` model requires around a power of 2 increase to both content and style weights in order to achieve good results. 
 
