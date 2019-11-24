@@ -18,11 +18,6 @@ It is important to ensure that your style image(s) are high quality. The quality
 You can use thousands of style images if you choose and that will not increase memory usage. However, it takes time to load style images into the network, and thus using more style images will take longer to load.
 
 
-
-Total variance denoising should be set to 0 with `-tv_weight 0` if you wish to get as sharp a result as possible. When using the NIN model or another model that produces noticeable artifacts, you can use a really low TV weight to help remove them.
-
-
-
 ## Choosing Parameters
 
 
@@ -41,6 +36,12 @@ python3 neural_style.py -seed 876 -tv_weight 0 -output_image out3.png -init imag
 
 python3 neural_style.py -seed 876 -tv_weight 0 -output_image out4.png -init image -init_image out3.png -image_size 1536
 ```
+
+### Total Variance Denoising
+
+Total variance denoising should be set to 0 with `-tv_weight 0` if you wish to get as sharp a result as possible. When using the NIN model or another model that produces noticeable artifacts, you can use a really low TV weight to help remove them.
+
+Total variance denoising produces a smoothing/blurring effect on output images.
 
 
 ### Content & Style Weights
