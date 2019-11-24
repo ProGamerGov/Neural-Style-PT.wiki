@@ -4,8 +4,9 @@
 
 ---
 
+## Choosing Parameters
 
-## Content & Style Images
+### Content & Style Images
 
 By default, almost any image can be used for either the content or style image inputs. Though content and style images with similar shapes, features, color, content/detail ratios (ex: a painted portrait and an image of someone where both figures are roughly the same size, with the same size background), have been found to work particularly well.
 
@@ -16,26 +17,6 @@ It is important to ensure that your style image(s) are high quality. The quality
 * You can see an example of how style image quality affects output images [here](https://camo.githubusercontent.com/83c587f8c430c5a81bd6849b7ed9bab6ab44c3fb/68747470733a2f2f692e696d6775722e636f6d2f31327a6d6b484e2e6a7067).
 
 You can use thousands of style images if you choose and that will not increase memory usage. However, it takes time to load style images into the network, and thus using more style images will take longer to load.
-
-
-## Choosing Parameters
-
-
-For this guide we are going to use the same parameters for each multiscale generation step, but others have found great success with changing some parameters each step.
-
-
-
-For the basic multiscale generation example, we will add a seed value to make our results repeatable. We will also set `-tv_weight` to `0`, to make sure our results are as sharp looking as possible. Total variance denoising (TV) works by blurring and smoothing an image, so if you do not want that, then make sure it's set to 0.
-
-```
-python3 neural_style.py -seed 876 -tv_weight 0 -output_image out1.png -image_size 512
-
-python3 neural_style.py -seed 876 -tv_weight 0 -output_image out2.png -init image -init_image out1.png -image_size 720
-
-python3 neural_style.py -seed 876 -tv_weight 0 -output_image out3.png -init image -init_image out2.png -image_size 1024
-
-python3 neural_style.py -seed 876 -tv_weight 0 -output_image out4.png -init image -init_image out3.png -image_size 1536
-```
 
 ### Total Variance Denoising
 
@@ -115,6 +96,25 @@ Normalizing the layer weights results in style image features becoming more like
 
 
 If you are not familiar with the concept of multiscale generation and why it's used, please read the [Multiscale Generation for Beginners](https://github.com/ProGamerGov/neural-style-pt/wiki/Multiscale-Generation-for-Beginners) guide before continuing.
+
+## Choosing Parameters
+
+
+For this guide we are going to use the same parameters for each multiscale generation step, but others have found great success with changing some parameters each step.
+
+
+For the basic multiscale generation example used below, we will add a seed value to make our results repeatable. We will also set `-tv_weight` to `0`, to make sure our results are as sharp looking as possible.
+
+```
+python3 neural_style.py -seed 876 -tv_weight 0 -output_image out1.png -image_size 512
+
+python3 neural_style.py -seed 876 -tv_weight 0 -output_image out2.png -init image -init_image out1.png -image_size 720
+
+python3 neural_style.py -seed 876 -tv_weight 0 -output_image out3.png -init image -init_image out2.png -image_size 1024
+
+python3 neural_style.py -seed 876 -tv_weight 0 -output_image out4.png -init image -init_image out3.png -image_size 1536
+```
+
 
 ### A Quick Note
 
