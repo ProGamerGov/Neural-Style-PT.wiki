@@ -97,6 +97,14 @@ The output image format is specified by the extension used in the output image's
 
 The `-cudnn_autotune` uses a little extra memory to try and speed things up. You can omit this parameter if you wish to use a bit less GPU memory. 
 
+
+### Normalizing Weights 
+
+Every layer in convolution neural network has channels (also called filters or neurons). Higher layers have more channels while lower layers have less channels. By default, every layer is given the content or style weight values. The `-normalize_weights` parameter divides the specified content and style weight values by the number of channels in each layer, results in different weights for each layer. The end results is that lower layers will end up with a higher weight value than higher layers. 
+
+Normalizing the layer weights results in style image features becoming more like those found in the original style image. This is a similar effect to running a multiscale generation script multiple times on the same output image.  
+
+
 ---
 
 ---
