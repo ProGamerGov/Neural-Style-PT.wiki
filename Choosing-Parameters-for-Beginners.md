@@ -161,7 +161,7 @@ python3 neural_style.py -seed 876 -tv_weight 0 -output_image out5.png -init imag
 # Step 6
 python3 neural_style.py -seed 876 -tv_weight 0 -output_image out6.png -init image \
 -init_image out5.png -image_size 1920 -num_iterations 200 -save_iter 0 \
--content_weight 0.5 -style_weight 4000 -backend cudnn -cudnn_autotune -optmizer adam \
+-content_weight 0.5 -style_weight 4000 -backend cudnn -cudnn_autotune -optimizer adam \
 -content_image examples/inputs/brad_pitt.jpg -style_image examples/inputs/starry_night_google.jpg
 ```
 
@@ -246,7 +246,7 @@ python3 linear-color-transfer.py -t out5.png -s examples/inputs/starry_night_goo
 # Step 6
 python3 neural_style.py -seed 876 -tv_weight 0 -output_image out6.png -init image \
 -init_image out5_hist.png -image_size 1920 -num_iterations 200 -save_iter 0 \
--content_weight 0.5 -style_weight 4000 -backend cudnn -cudnn_autotune -optmizer adam \
+-content_weight 0.5 -style_weight 4000 -backend cudnn -cudnn_autotune -optimizer adam \
 -content_image examples/inputs/brad_pitt.jpg -style_image examples/inputs/starry_night_google.jpg
 ```
 
