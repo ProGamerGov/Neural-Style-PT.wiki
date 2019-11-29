@@ -41,6 +41,14 @@ Here are the same benchmarks on a GTX 1080:
 * `-backend cudnn -cudnn_autotune -optimizer lbfgs`: 23 seconds
 * `-backend cudnn -cudnn_autotune -optimizer adam`: 24 seconds
 
+Here are the same benchmarks on a NVIDIA GRID K520:
+* `-backend nn -optimizer lbfgs`: 236 seconds
+* `-backend nn -optimizer adam`: 209 seconds
+* `-backend cudnn -optimizer lbfgs`: 226 seconds
+* `-backend cudnn -optimizer adam`: 200 seconds
+* `-backend cudnn -cudnn_autotune -optimizer lbfgs`: 226 seconds
+* `-backend cudnn -cudnn_autotune -optimizer adam`: 200 seconds
+
 Here are the same benchmarks on a Tesla T4 with different settings:
 * `-backend nn -optimizer lbfgs`: 72 seconds
 * `-backend nn -optimizer adam`: 66 seconds
