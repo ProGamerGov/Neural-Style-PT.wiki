@@ -5,7 +5,7 @@
 ---
 
 
-Google Colaboratory offers free access to a single 12GB NVIDIA Tesla T4 or Tesla K80 GPU for machine learning projects. There are some limitations however, and you can learn more about them here: https://research.google.com/colaboratory/faq.html
+Google Colaboratory offers free access to a single 12GB NVIDIA Tesla T4, Tesla K80 GPU or a Tesla P100-PCIE-16GB for machine learning projects. There are some limitations however, and you can learn more about them here: https://research.google.com/colaboratory/faq.html
 
 ## Setup
 
