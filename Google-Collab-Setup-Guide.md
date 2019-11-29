@@ -225,5 +225,12 @@ Here are the times for running 500 iterations with `-image_size=512` on a Tesla 
 * `-backend cudnn -cudnn_autotune -optimizer lbfgs`: 51 seconds
 * `-backend cudnn -cudnn_autotune -optimizer adam`: 43 seconds
 
+Here are the times for running 500 iterations with `-image_size=512` on a Tesla P100-PCIE-16GB with different settings:
+* `-backend nn -optimizer lbfgs`: 61 seconds
+* `-backend nn -optimizer adam`: 47 seconds
+* `-backend cudnn -optimizer lbfgs`: 37 seconds
+* `-backend cudnn -optimizer adam`: 23 seconds
+* `-backend cudnn -cudnn_autotune -optimizer lbfgs`: 39 seconds
+* `-backend cudnn -cudnn_autotune -optimizer adam`: 25 seconds
 
 ---
