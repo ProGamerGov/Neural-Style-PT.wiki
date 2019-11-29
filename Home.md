@@ -36,6 +36,8 @@ Welcome to the neural-style-pt wiki!
 
 * [List of User Created Multiscale Generation/Resolution Script Examples](https://github.com/ProGamerGov/Multiscale-Resolution-Scripts/wiki/Bash-Scripts)
 
+* [GPU Benchmarks](https://github.com/ProGamerGov/neural-style-pt/wiki/GPU-Benchmarks)
+
 * [Image Formats Supported By neural-style-pt](https://github.com/ProGamerGov/neural-style-pt/wiki/Supported-Image-Formats)
 
 * [Transitioning From neural-style to neural-style-pt](https://github.com/ProGamerGov/neural-style-pt/wiki/Transitioning-from-neural-style-to-neural-style-pt)
