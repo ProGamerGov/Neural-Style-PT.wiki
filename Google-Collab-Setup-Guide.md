@@ -21,6 +21,8 @@ Google Colaboratory offers free access to a single 12GB NVIDIA Tesla T4, Tesla K
 
 5. Refer to the [visual guide](https://github.com/ProGamerGov/neural-style-pt/wiki/Google-Collab-Setup-Guide#visual-guide) for more information on how to upload, download, and delete files.
 
+6. You can terminate (stop running) the instance at "Runtime > Manage sessions > Terminate" in Collab, or it will automatically terminate after a set period of time if your browser is no longer connected to it.
+
 
 ### Github
 
