@@ -194,6 +194,37 @@ Source: https://github.com/shelhamer/fcn.berkeleyvision.org
 
 ---
 
+### **FCN-32s PASCAL-Context** by **University of California, Berkeley**
+
+
+Model file: `pascalcontext-fcn32s-heavy.pth`
+
+Usable layers: relu1_1, relu1_2, relu2_1, relu2_2, relu3_1, relu3_2, relu3_3, relu4_1, relu4_2, relu4_3, relu5_1, relu5_2, relu5_3
+
+Basic command:
+
+    python3 neural_style.py -style_image [image1] -content_image [image2] -output_image [outimage] -model_file models/pascalcontext-fcn32s-heavy.pth -content_layers relu1_1,relu2_1,relu3_1,relu4_1,relu5_1 -style_layers relu1_1,relu2_1,relu3_1,relu4_1,relu5_1
+
+
+Source: https://github.com/shelhamer/fcn.berkeleyvision.org
+
+---
+
+### **FCN-32s SIFT Flow** by **University of California, Berkeley**
+
+
+Model file: `siftflow-fcn32s-heavy.pth`
+
+Usable layers: relu1_1, relu1_2, relu2_1, relu2_2, relu3_1, relu3_2, relu3_3, relu4_1, relu4_2, relu4_3, relu5_1, relu5_2, relu5_3
+
+Basic command:
+
+    python3 neural_style.py -style_image [image1] -content_image [image2] -output_image [outimage] -model_file models/siftflow-fcn32s-heavy.pth -content_layers relu1_1,relu2_1,relu3_1,relu4_1,relu5_1 -style_layers relu1_1,relu2_1,relu3_1,relu4_1,relu5_1
+
+
+Source: https://github.com/shelhamer/fcn.berkeleyvision.org
+
+---
 
 ### **VGG-16 channel pruning** from **Channel Pruning for Accelerating Very Deep Neural Networks (ICCV'17)**
 
