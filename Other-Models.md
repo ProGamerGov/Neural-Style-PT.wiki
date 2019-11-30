@@ -11,7 +11,7 @@ All of the models listed below in neural-style-pt's model zoo are **available fo
 After downloading the models, it is recommended that you place them into your model directory for ease of use.
 
 
-Currently, the following models are officially supported by neural-style-pt in addition to the default models: `VGG16_SOD_finetune`, `fcn32s-heavy-pascal`, `nyud-fcn32s-color-heavy`, `channel_pruning`, `vgg16_places365`, `vgg16_hybrid1365`, `VGG16-Stylized-ImageNet`. See below for more in depth information on each model.
+Currently, the following models are officially supported by neural-style-pt in addition to the default models: `VGG16_SOD_finetune`, `fcn32s-heavy-pascal`, `nyud-fcn32s-color-heavy`, `pascalcontext-fcn32s-heavy`, `siftflow-fcn32s-heavy`, `channel_pruning`, `vgg16_places365`, `vgg16_hybrid1365`, `VGG16-Stylized-ImageNet`. See below for more in depth information on each model.
 
 
 ### Basic usage
