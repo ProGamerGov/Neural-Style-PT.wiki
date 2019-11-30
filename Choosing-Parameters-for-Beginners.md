@@ -116,7 +116,7 @@ Normalizing the layer weights results in style image features becoming more like
 
 If you are not familiar with the concept of multiscale generation and why it's used, please read the [Multiscale Generation for Beginners](https://github.com/ProGamerGov/neural-style-pt/wiki/Multiscale-Generation-for-Beginners) guide before continuing.
 
-# Choosing Parameters
+## Choosing Parameters
 
 
 For this guide we are going to use the same parameters for each multiscale generation step, but others have found great success with changing some parameters each step.
