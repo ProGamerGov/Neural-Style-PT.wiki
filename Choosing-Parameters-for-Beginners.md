@@ -281,6 +281,81 @@ python3 neural_style.py -seed 876 -tv_weight 0 -output_image out6.png -init imag
 
 ![](https://user-images.githubusercontent.com/10626398/69486827-ebd08680-0e47-11ea-8d0b-74c3233a069d.jpg)
 
+---
+
+---
+
+# Using Other Models
+
+Using different models (via the `-model_file` parameter) can completely change what your output image looks like. Some models may also perform better with certain kinds of styles and content images. Other models are best used to help push the maximum image size higher. You can a list of compatible models available for download [here](https://github.com/ProGamerGov/neural-style-pt/wiki/Other-Models). 
+
+Here's [the above histogram matching example](https://github.com/ProGamerGov/neural-style-pt/wiki/Choosing-Parameters-for-Beginners#using-histogram-matching) run with each of the available models (parametesr are the exact same unless specified):
+
+
+---
+
+## VGG_ILSVRC_19_layers vs VGG_ILSVRC_16_layers
+
+---
+
+![](https://user-images.githubusercontent.com/10626398/69905734-d1e6f480-13af-11ea-98aa-84786534f749.jpg)
+
+---
+
+## NIN vs Channel Pruning 
+
+---
+
+![](https://user-images.githubusercontent.com/10626398/69905738-dad7c600-13af-11ea-855f-9fb141be862e.jpg)
+
+- The NIN model used layers `-content_layers relu0,relu3,relu7,relu12 -style_layers relu0,relu3,relu7,relu12`, and a `-style_weight` of `40000`.
+
+---
+
+## VGG-16 SOD Finetune vs VGG16-Stylized-ImageNet
+
+---
+
+![](https://user-images.githubusercontent.com/10626398/69905743-ddd2b680-13af-11ea-9695-5a986318c0a3.jpg)
+
+- The Stylized ImageNet output used a `-style_weight` of `360000`.
+
+---
+
+## VGG-16 Places365 vs VGG-16 Hybrid1365
+
+---
+
+![](https://user-images.githubusercontent.com/10626398/69905742-dd3a2000-13af-11ea-9ce6-f0ad56db8df2.jpg)
+
+---
+
+## FCN-32s PASCAL-Context vs FCN-32s SIFT Flow
+
+---
+
+![](https://user-images.githubusercontent.com/10626398/69905737-d90e0280-13af-11ea-9ebf-775698188b04.jpg)
+
+---
+
+## PASCAL VOC FCN-32s Heavy vs PASCAL VOC NYUD FCN-32s Color Heavy
+
+---
+
+![](https://user-images.githubusercontent.com/10626398/69905739-dc08f300-13af-11ea-8fa0-311ff2823847.jpg)
+
+---
+
+
+## Changing Parameters For A Model
+
+Sometimes you have to change your content and style weights if you use a different to achieve a similar level of stylization: 
+
+![](https://user-images.githubusercontent.com/10626398/69905663-0908d600-13af-11ea-958e-415221852c7d.jpg)
+
+- Both models are the `nin_imagenet.pth` model.
+
+- On the left: `-style_weight 40000`, right: `-style_weight 4000`.
 
 ---
 
