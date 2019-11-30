@@ -287,7 +287,11 @@ python3 neural_style.py -seed 876 -tv_weight 0 -output_image out6.png -init imag
 
 # Using Other Models
 
-Using different models (via the `-model_file` parameter) can completely change what your output image looks like. Some models may also perform better with certain kinds of styles and content images. Other models are best used to help push the maximum image size higher. You can a list of compatible models available for download [here](https://github.com/ProGamerGov/neural-style-pt/wiki/Other-Models). 
+Using different models (via the `-model_file` parameter) can completely change what your output image looks like. 
+
+- Some models may also perform better with certain kinds of styles and content images. Other models are best used to help push the maximum image size higher. 
+
+- You can a list of compatible models available for download [here](https://github.com/ProGamerGov/neural-style-pt/wiki/Other-Models). 
 
 Here's [the above histogram matching example](https://github.com/ProGamerGov/neural-style-pt/wiki/Choosing-Parameters-for-Beginners#using-histogram-matching) run with each of the available models (parametesr are the exact same unless specified):
 
