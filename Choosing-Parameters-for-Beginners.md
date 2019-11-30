@@ -289,7 +289,7 @@ python3 neural_style.py -seed 876 -tv_weight 0 -output_image out6.png -init imag
 
 Using different models (via the `-model_file` parameter) can completely change what your output image looks like. 
 
-- Some models may also perform better with certain kinds of styles and content images. Other models are best used to help push the maximum image size higher. 
+- Some models may also perform better with certain kinds of styles and content images. Other models are best used to help push the maximum image size higher, like NIN or the Channel Pruning model. 
 
 - You can a list of compatible models available for download [here](https://github.com/ProGamerGov/neural-style-pt/wiki/Other-Models). 
 
