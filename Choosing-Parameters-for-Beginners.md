@@ -7,6 +7,14 @@
 # Choosing Parameters
 
 
+* [Putting It All Together](https://github.com/ProGamerGov/neural-style-pt/wiki/Choosing-Parameters-for-Beginners#putting-it-all-together)
+
+* [Using Other Models](https://github.com/ProGamerGov/neural-style-pt/wiki/Choosing-Parameters-for-Beginners#using-other-models)
+
+* [Other Examples](https://github.com/ProGamerGov/neural-style-pt/wiki/Choosing-Parameters-for-Beginners#other-examples)
+
+
+
 You use parameters to control what the neural network sees and how it sees input images. You also use parameters to control what the goals (targets) are for the network, and which goals should have priority over others. 
 
 The network can be thought of as always containing at least 3 images, the style image, the content image, and the output image. Every iteration, calculations are made with respect to content and style targets to see how to change the output.
