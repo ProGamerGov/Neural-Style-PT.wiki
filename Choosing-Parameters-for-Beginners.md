@@ -370,6 +370,7 @@ Sometimes you have to change your content and style weights if you use a differe
 
 ---
 
+# Other Examples
 
 You can find other examples of parameters used by others in these places:
 
