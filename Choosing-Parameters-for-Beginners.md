@@ -103,7 +103,7 @@ Normalizing the layer weights results in style image features becoming more like
 
 If you are not familiar with the concept of multiscale generation and why it's used, please read the [Multiscale Generation for Beginners](https://github.com/ProGamerGov/neural-style-pt/wiki/Multiscale-Generation-for-Beginners) guide before continuing.
 
-## Choosing Parameters
+# Choosing Parameters
 
 
 For this guide we are going to use the same parameters for each multiscale generation step, but others have found great success with changing some parameters each step.
@@ -212,7 +212,7 @@ python3 neural_style.py -seed 876 -tv_weight 0 -output_image out6.png -init imag
 
 ---
 
-### Using Histogram Matching
+## Using Histogram Matching
 
 Now, let's try the above example with histogram matching!
 
