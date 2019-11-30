@@ -4,7 +4,7 @@
 
 ---
 
-## Choosing Parameters
+# Choosing Parameters
 
 
 You use parameters to control what the neural network sees and how it sees input images. You also use parameters to control what the goals (targets) are for the network, and which goals should have priority over others. 
@@ -98,7 +98,7 @@ Normalizing the layer weights results in style image features becoming more like
 ---
 
 
-## Putting It All Together
+# Putting It All Together
 
 
 If you are not familiar with the concept of multiscale generation and why it's used, please read the [Multiscale Generation for Beginners](https://github.com/ProGamerGov/neural-style-pt/wiki/Multiscale-Generation-for-Beginners) guide before continuing.
