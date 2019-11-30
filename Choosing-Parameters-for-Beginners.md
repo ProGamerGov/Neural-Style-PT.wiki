@@ -64,6 +64,11 @@ For the purpose of style transfer, the chosen style layers will affect the outpu
 The original research paper used average pooling, but users have found that max pooling gives better results. By default the `-pooling` parameter is set to `max`, so you don't have to specify max pooling.
 
 
+### Seed 
+
+By default the seed will be random every time you run the code. By specifying a seed value, you can recreate the exact same output when running the same parameters again. You can also specify/change the seed value to slightly alter the output image.
+
+
 ### Printing Iterations 
 
 By default iteration loss values are printed every 50 iterations. But you can change that with the `-print_iter` parameter. Loss values should decrease as more iterations are performed, if everything is working correctly. 
