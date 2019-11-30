@@ -204,7 +204,7 @@ python3 neural_style.py -seed 876 -tv_weight 0 -output_image out6.png -init imag
 * The value that the `-image_size` parameter increases by each step should not be too large or else the network will not be able to properly increase the output image's quality as it's size goes up. Too few iterations on a step will also prevent the network from increasing the output image's quality.
 
 
-#### The Results
+### The Results
 
 
 ![](https://user-images.githubusercontent.com/10626398/69486732-b0818800-0e46-11ea-9335-a1c8d99c23c3.jpg)
@@ -276,7 +276,7 @@ python3 neural_style.py -seed 876 -tv_weight 0 -output_image out6.png -init imag
 -content_image examples/inputs/brad_pitt.jpg -style_image examples/inputs/starry_night_google.jpg
 ```
 
-#### The Results
+### The Results
 
 
 ![](https://user-images.githubusercontent.com/10626398/69486827-ebd08680-0e47-11ea-8d0b-74c3233a069d.jpg)
