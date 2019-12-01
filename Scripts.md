@@ -5,6 +5,15 @@ These are scripts which can be used to enhance neural-style-pt's capabilities.
 
 ---
 
+genekogan's [neural-style-pt](https://github.com/genekogan/neural-style-pt)
+
+* A PyTorch translation of: https://gist.github.com/ProGamerGov/bcbd27a3d2e431adb73ef158d9990d93
+
+* More info: https://github.com/jcjohnson/neural-style/wiki/Scripts#new-parameters
+
+
+---
+
 [neural_style_deepdream.py](https://gist.github.com/ProGamerGov/a9f49e2a68d8d0bdb78e266c3ff20208)
 
 * Adds `-deepdream_layers`, `-deepdream_weight`, `-deepdream_channels`, `-deepdream_channel_mode` parameters. 
