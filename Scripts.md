@@ -5,7 +5,7 @@ These are scripts which can be used to enhance neural-style-pt's capabilities.
 
 ---
 
-genekogan's [neural-style-pt](https://github.com/genekogan/neural-style-pt)
+[genekogan](https://github.com/genekogan)'s [neural-style-pt](https://github.com/genekogan/neural-style-pt)
 
 * A PyTorch translation of: https://gist.github.com/ProGamerGov/bcbd27a3d2e431adb73ef158d9990d93
 
