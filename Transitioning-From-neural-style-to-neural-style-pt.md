@@ -18,7 +18,7 @@ While neural-style-pt is very similar to the original [neural-style](https://git
 
 * The `-gpu` parameter now reads the character `c` as the cpu instead of `-1`.
 
-* The `-proto_file` parameter has been completely removed. Model layers and architecture are now determined based on the model's name.
+* The `-proto_file` parameter has been completely removed. Model layers and architecture are now determined based on the model's name. You can find compatible models [here](https://github.com/ProGamerGov/neural-style-pt/wiki/Other-Models).
 
 * A new `-normalize_weights` parameter has been added. Based on a feature from [NeuralImageSynthesis](https://github.com/leongatys/NeuralImageSynthesis).
 
