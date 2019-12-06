@@ -9,6 +9,8 @@ These are scripts which can be used to enhance neural-style-pt's capabilities.
 
 * This version of neural-style-pt comes with an easily modifiable 3 loss module type, that can be used to experiment.
 
+* This script won't do anything new unless you create the loss function for the test loss module.
+
 ---
 
 [genekogan](https://github.com/genekogan)'s [neural-style-pt](https://github.com/genekogan/neural-style-pt)
