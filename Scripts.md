@@ -5,6 +5,12 @@ These are scripts which can be used to enhance neural-style-pt's capabilities.
 
 ---
 
+[neural_style_test_loss.py](https://gist.github.com/ProGamerGov/bc5c1a1277ae7286495f62b09bc2778a)
+
+* This version of neural-style-pt comes with an easily modifiable 3 loss module type, that can be used to experiment.
+
+---
+
 [genekogan](https://github.com/genekogan)'s [neural-style-pt](https://github.com/genekogan/neural-style-pt)
 
 * A PyTorch translation of: [neural_style_seg.lua](https://gist.github.com/ProGamerGov/bcbd27a3d2e431adb73ef158d9990d93)
