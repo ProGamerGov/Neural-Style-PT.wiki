@@ -5,6 +5,12 @@ These are scripts which can be used to enhance neural-style-pt's capabilities.
 
 ---
 
+[Python_Style_Transfer_GUI](https://github.com/spot92/Python_Style_Transfer_GUI)
+
+* A GUI version of neural-style-pt with a slightly modified image resizing setup.
+
+---
+
 [neural_style_test_loss.py](https://gist.github.com/ProGamerGov/bc5c1a1277ae7286495f62b09bc2778a)
 
 * This version of neural-style-pt comes with an easily modifiable 3 loss module type, that can be used to experiment.
@@ -18,6 +24,10 @@ These are scripts which can be used to enhance neural-style-pt's capabilities.
 * A PyTorch translation of: [neural_style_seg.lua](https://gist.github.com/ProGamerGov/bcbd27a3d2e431adb73ef158d9990d93)
 
 * More info: https://github.com/jcjohnson/neural-style/wiki/Scripts#new-parameters
+
+* There's a [histogram loss](https://github.com/genekogan/neural-style-pt/tree/histogram-loss) branch that implements histogram losses.
+
+* There's also a [continuous masking](https://github.com/genekogan/neural-style-pt/tree/continuous-masking) branch.
 
 
 ---
