@@ -13,7 +13,7 @@ These are scripts which can be used to enhance neural-style-pt's capabilities.
 
 [neural_style_test_loss.py](https://gist.github.com/ProGamerGov/bc5c1a1277ae7286495f62b09bc2778a)
 
-* This version of neural-style-pt comes with an easily modifiable 3 loss module type, that can be used to experiment.
+* This version of neural-style-pt comes with an easily modifiable loss module based on the content/style loss modules, that can be used to experiment.
 
 * This script won't do anything new unless you create the loss function for the test loss module. It's meant for modders, researchers, and those looking to experiment with new loss functions.
 
