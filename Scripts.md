@@ -15,7 +15,7 @@ These are scripts which can be used to enhance neural-style-pt's capabilities.
 
 * This version of neural-style-pt comes with an easily modifiable 3 loss module type, that can be used to experiment.
 
-* This script won't do anything new unless you create the loss function for the test loss module.
+* This script won't do anything new unless you create the loss function for the test loss module. It's meant for modders, researchers, and those looking to experiment with new loss functions.
 
 ---
 
