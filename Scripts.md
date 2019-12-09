@@ -7,7 +7,14 @@ These are scripts which can be used to enhance neural-style-pt's capabilities.
 
 [Python_Style_Transfer_GUI](https://github.com/spot92/Python_Style_Transfer_GUI)
 
-* A GUI version of neural-style-pt with a slightly modified image resizing setup.
+* A GUI version of spot92's neural-style-pt.
+
+
+---
+
+spot92's [neural-style-pt](https://github.com/spot92/neural-style-pt)
+
+* Changes the way image sizing works, based on: https://github.com/bmaltais/neural-style
 
 ---
 
