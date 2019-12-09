@@ -5,19 +5,6 @@ These are scripts which can be used to enhance neural-style-pt's capabilities.
 
 ---
 
-[Python_Style_Transfer_GUI](https://github.com/spot92/Python_Style_Transfer_GUI)
-
-* A GUI version of spot92's neural-style-pt.
-
-
----
-
-spot92's [neural-style-pt](https://github.com/spot92/neural-style-pt)
-
-* Changes the way image sizing works, based on: https://github.com/bmaltais/neural-style
-
----
-
 [neural_style_test_loss.py](https://gist.github.com/ProGamerGov/bc5c1a1277ae7286495f62b09bc2778a)
 
 * This version of neural-style-pt comes with an easily modifiable loss module based on the content/style loss modules, that can be used to experiment.
@@ -36,6 +23,18 @@ spot92's [neural-style-pt](https://github.com/spot92/neural-style-pt)
 
 * There's also a [continuous masking](https://github.com/genekogan/neural-style-pt/tree/continuous-masking) branch.
 
+---
+
+[Python_Style_Transfer_GUI](https://github.com/spot92/Python_Style_Transfer_GUI)
+
+* A GUI version of spot92's neural-style-pt.
+
+
+---
+
+spot92's [neural-style-pt](https://github.com/spot92/neural-style-pt)
+
+* Changes the way image sizing works, based on: https://github.com/bmaltais/neural-style
 
 ---
 
