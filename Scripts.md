@@ -22,7 +22,7 @@ These are scripts which can be used to enhance neural-style-pt's capabilities.
 
 * A PyTorch translation of: [neural_style_seg.lua](https://gist.github.com/ProGamerGov/bcbd27a3d2e431adb73ef158d9990d93)
 
-* More info: https://github.com/jcjohnson/neural-style/wiki/Scripts#new-parameters
+* More info for [neural_style_seg.lua](https://gist.github.com/ProGamerGov/bcbd27a3d2e431adb73ef158d9990d93): https://github.com/jcjohnson/neural-style/wiki/Scripts#new-parameters
 
 * There's a [histogram loss](https://github.com/genekogan/neural-style-pt/tree/histogram-loss) branch that implements histogram losses.
 
