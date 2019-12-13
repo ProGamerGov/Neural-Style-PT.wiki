@@ -300,7 +300,7 @@ python3 neural_style.py -seed 876 -tv_weight 0 -output_image out6.png -init imag
 
 # Using Other Models
 
-Using different models (via the `-model_file` parameter) can completely change what your output image looks like. 
+Using different models (via the `-model_file` parameter) can completely change what your output image looks like. In essence each model has it's own style that influences the output image.
 
 - Some models may also perform better with certain kinds of styles and content images. Other models are best used to help push the maximum image size higher, like NIN or the Channel Pruning model. 
 
