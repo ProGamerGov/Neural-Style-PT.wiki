@@ -18,6 +18,9 @@ These are scripts which can be used to enhance neural-style-pt's capabilities.
 
 - Implements histogram loss layers as a separate layer type alongside content and style loss layers.
 
+
+- See the included README for more info on the new parameters and how to use them.
+
 ---
 
 [neural_style_test_loss.py](https://gist.github.com/ProGamerGov/bc5c1a1277ae7286495f62b09bc2778a)
