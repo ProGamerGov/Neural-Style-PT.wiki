@@ -5,6 +5,14 @@ These are scripts which can be used to enhance neural-style-pt's capabilities.
 
 ---
 
+[neural_style_hist_loss](https://gist.github.com/ProGamerGov/30e95ac9ff42f3e09288ae07dc012a76)
+
+- Implements histogram loss layers using custom CUDA code as a separate layer type alongside content and style loss layers.
+
+- See the included README for more info on the new parameters and how to use them.
+
+---
+
 [neural_style_mean.py](https://gist.github.com/ProGamerGov/9c2aa72f21f0f22c64d0a6ee7294cf3c)
 
 - Implements mean loss layers as a separate layer type alongside content and style loss layers. Also implements optional histogram matching preprocessing.
