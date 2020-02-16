@@ -7,7 +7,7 @@ These are scripts which can be used to enhance neural-style-pt's capabilities.
 
 [neural_style_hooks.py](https://gist.github.com/ProGamerGov/87ffdefc91afbca5a8f4e10a7b1f7b82)
 
-- Use the `-use_hooks` parameter to use forward hooks instead of layers to computer content and style loss. Everything else is exactly the same as the original.
+- Use the `-use_hooks` parameter to use [forward hooks](https://pytorch.org/tutorials/beginner/former_torchies/nnft_tutorial.html#forward-and-backward-function-hooks) instead of layers to computer content and style loss. Everything else is exactly the same as the original.
 
 - This version of neural-style-pt is meant more as a proof of concept to show that hooks can be used instead of layers.
 
