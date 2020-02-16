@@ -5,6 +5,14 @@ These are scripts which can be used to enhance neural-style-pt's capabilities.
 
 ---
 
+[neural_style_hooks.py](https://gist.github.com/ProGamerGov/87ffdefc91afbca5a8f4e10a7b1f7b82)
+
+- Use the `-use_hooks` parameter to use forward hooks instead of layers to computer content and style loss. Everything else is exactly the same as the original.
+
+- This version of neural-style-pt is meant more as a proof of concept to show that hooks can be used instead of layers.
+
+---
+
 [neural_style_hist_loss](https://gist.github.com/ProGamerGov/30e95ac9ff42f3e09288ae07dc012a76)
 
 - Implements histogram loss layers using custom CUDA code as a separate layer type alongside content and style loss layers.
