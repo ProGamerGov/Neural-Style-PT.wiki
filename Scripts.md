@@ -5,7 +5,7 @@ These are scripts which can be used to enhance neural-style-pt's capabilities.
 
 ---
 
-[neural_style_tile.py]()
+[neural_style_tile.py](https://gist.github.com/ProGamerGov/89693fc33e813ae9f63862f1d01b9369)
 
 - Implements seamless tiling.
 
