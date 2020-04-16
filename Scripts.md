@@ -2,6 +2,11 @@
 
 These are scripts which can be used to enhance neural-style-pt's capabilities.
 
+---
+
+[neural-dream](https://github.com/ProGamerGov/neural-dream)
+
+- A PyTorch implementation of the DeepDream algorithm, based on neural-style-pt.
 
 ---
 
