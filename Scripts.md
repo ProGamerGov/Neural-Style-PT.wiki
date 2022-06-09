@@ -157,3 +157,9 @@ spot92's [neural-style-pt](https://github.com/spot92/neural-style-pt)
 * The Neural-Tools wiki (includes extensive usage information and results for comparison with normal style transfer), can be found [here](https://github.com/ProGamerGov/Neural-Tools).
 
 ---
+
+[captum-tutorials](https://github.com/ProGamerGov/captum-tutorials)
+
+* This project features implementations of neural style transfer written for PyTorch's Captum library.
+
+---
